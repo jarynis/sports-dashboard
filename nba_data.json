@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-08T03:37:05.370042+00:00",
+  "updatedAt": "2026-12-08T04:40:32.119058+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-08T01:00Z",
-      "home": "New Orleans Pelicans",
-      "away": "Golden State Warriors",
-      "hs": "115",
-      "as": "116",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-09T00:00Z",
       "home": "Atlanta Hawks",
@@ -108,6 +99,15 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-11T03:00Z",
+      "home": "Golden State Warriors",
+      "away": "Denver Nuggets",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
@@ -117,6 +117,15 @@
       "away": "Brooklyn Nets",
       "hs": "91",
       "as": "118",
+      "state": "post",
+      "done": true
+    },
+    {
+      "date": "2026-12-08T01:00Z",
+      "home": "New Orleans Pelicans",
+      "away": "Golden State Warriors",
+      "hs": "119",
+      "as": "120",
       "state": "post",
       "done": true
     },
@@ -209,15 +218,6 @@
       "as": "102",
       "state": "post",
       "done": true
-    },
-    {
-      "date": "2026-12-06T00:30Z",
-      "home": "Detroit Pistons",
-      "away": "Boston Celtics",
-      "hs": "103",
-      "as": "117",
-      "state": "post",
-      "done": true
     }
   ],
   "table": [
@@ -305,11 +305,11 @@
     {
       "team": "Golden State Warriors",
       "played": "-",
-      "wins": "11",
+      "wins": "12",
       "draws": "-",
       "losses": "10",
-      "pct": ".524",
-      "streak": "L1"
+      "pct": ".545",
+      "streak": "W1"
     },
     {
       "team": "Houston Rockets",
@@ -388,9 +388,9 @@
       "played": "-",
       "wins": "7",
       "draws": "-",
-      "losses": "16",
-      "pct": ".304",
-      "streak": "L1"
+      "losses": "17",
+      "pct": ".292",
+      "streak": "L2"
     },
     {
       "team": "New York Knicks",

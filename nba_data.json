@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-07T22:37:13.985752+00:00",
+  "updatedAt": "2026-12-08T00:24:28.040210+00:00",
   "fixtures": [
     {
       "date": "2026-12-08T00:00Z",
       "home": "Indiana Pacers",
       "away": "Miami Heat",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "16",
+      "as": "21",
+      "state": "in",
       "done": false
     },
     {

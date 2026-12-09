@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-09T03:58:13.105152+00:00",
+  "updatedAt": "2026-12-09T06:12:15.593661+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-09T02:30Z",
-      "home": "Memphis Grizzlies",
-      "away": "San Antonio Spurs",
-      "hs": "47",
-      "as": "57",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-11T00:00Z",
       "home": "Charlotte Hornets",
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-11T03:00Z",
+      "home": "Sacramento Kings",
+      "away": "Minnesota Timberwolves",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-09T02:30Z",
+      "home": "Memphis Grizzlies",
+      "away": "San Antonio Spurs",
+      "hs": "91",
+      "as": "109",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-09T00:00Z",
       "home": "Atlanta Hawks",
@@ -207,15 +216,6 @@
       "away": "Milwaukee Bucks",
       "hs": "136",
       "as": "109",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-06T20:30Z",
-      "home": "Houston Rockets",
-      "away": "Phoenix Suns",
-      "hs": "121",
-      "as": "110",
       "state": "post",
       "done": true
     }
@@ -352,9 +352,9 @@
       "played": "-",
       "wins": "16",
       "draws": "-",
-      "losses": "8",
-      "pct": ".667",
-      "streak": "W1"
+      "losses": "9",
+      "pct": ".640",
+      "streak": "L1"
     },
     {
       "team": "Miami Heat",
@@ -458,11 +458,11 @@
     {
       "team": "San Antonio Spurs",
       "played": "-",
-      "wins": "19",
+      "wins": "20",
       "draws": "-",
       "losses": "5",
-      "pct": ".792",
-      "streak": "W2"
+      "pct": ".800",
+      "streak": "W3"
     },
     {
       "team": "Toronto Raptors",

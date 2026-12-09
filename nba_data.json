@@ -1,22 +1,13 @@
 {
-  "updatedAt": "2026-12-09T01:55:47.398015+00:00",
+  "updatedAt": "2026-12-09T03:58:13.105152+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-09T00:00Z",
-      "home": "Atlanta Hawks",
-      "away": "Boston Celtics",
-      "hs": "77",
-      "as": "86",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-09T02:30Z",
       "home": "Memphis Grizzlies",
       "away": "San Antonio Spurs",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "47",
+      "as": "57",
+      "state": "in",
       "done": false
     },
     {
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-11T03:00Z",
+      "home": "Los Angeles Lakers",
+      "away": "Utah Jazz",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-09T00:00Z",
+      "home": "Atlanta Hawks",
+      "away": "Boston Celtics",
+      "hs": "97",
+      "as": "111",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-08T01:00Z",
       "home": "Chicago Bulls",
@@ -209,15 +218,6 @@
       "as": "110",
       "state": "post",
       "done": true
-    },
-    {
-      "date": "2026-12-06T03:00Z",
-      "home": "Portland Trail Blazers",
-      "away": "Memphis Grizzlies",
-      "hs": "88",
-      "as": "102",
-      "state": "post",
-      "done": true
     }
   ],
   "table": [
@@ -226,18 +226,18 @@
       "played": "-",
       "wins": "14",
       "draws": "-",
-      "losses": "8",
-      "pct": ".636",
-      "streak": "W1"
+      "losses": "9",
+      "pct": ".609",
+      "streak": "L1"
     },
     {
       "team": "Boston Celtics",
       "played": "-",
-      "wins": "15",
+      "wins": "16",
       "draws": "-",
       "losses": "8",
-      "pct": ".652",
-      "streak": "W3"
+      "pct": ".667",
+      "streak": "W4"
     },
     {
       "team": "Brooklyn Nets",

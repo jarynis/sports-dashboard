@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-12T02:19:22.781666+00:00",
+  "updatedAt": "2026-12-12T04:02:29.370799+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-12T01:00Z",
-      "home": "Boston Celtics",
-      "away": "San Antonio Spurs",
-      "hs": "53",
-      "as": "40",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-12T22:00Z",
       "home": "Memphis Grizzlies",
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-13T23:00Z",
+      "home": "Chicago Bulls",
+      "away": "Houston Rockets",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-12T01:00Z",
+      "home": "Boston Celtics",
+      "away": "San Antonio Spurs",
+      "hs": "94",
+      "as": "84",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-11T03:30Z",
       "home": "LA Clippers",
@@ -207,15 +216,6 @@
       "away": "Chicago Bulls",
       "hs": "101",
       "as": "106",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-11T00:00Z",
-      "home": "Washington Wizards",
-      "away": "Indiana Pacers",
-      "hs": "106",
-      "as": "105",
       "state": "post",
       "done": true
     }

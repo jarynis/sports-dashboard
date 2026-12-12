@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-12T21:41:31.790250+00:00",
+  "updatedAt": "2026-12-12T23:30:10.260107+00:00",
   "fixtures": [
     {
       "date": "2026-12-12T22:00Z",
       "home": "Memphis Grizzlies",
       "away": "Milwaukee Bucks",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "76",
+      "as": "55",
+      "state": "in",
       "done": false
     },
     {

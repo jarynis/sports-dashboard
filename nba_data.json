@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-11T23:37:36.019140+00:00",
+  "updatedAt": "2026-12-12T02:19:22.781666+00:00",
   "fixtures": [
     {
       "date": "2026-12-12T01:00Z",
       "home": "Boston Celtics",
       "away": "San Antonio Spurs",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "53",
+      "as": "40",
+      "state": "in",
       "done": false
     },
     {

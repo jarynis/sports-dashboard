@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-12T18:15:22.693234+00:00",
+  "updatedAt": "2026-12-12T19:39:59.882965+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-12T17:30Z",
-      "home": "Manchester City",
-      "away": "Chelsea",
-      "hs": "0",
-      "as": "1",
-      "done": false
-    },
     {
       "date": "2026-12-13T14:00Z",
       "home": "Arsenal",
@@ -80,9 +72,25 @@
       "hs": "0",
       "as": "0",
       "done": false
+    },
+    {
+      "date": "2026-12-19T15:00Z",
+      "home": "Manchester City",
+      "away": "Hull City",
+      "hs": "0",
+      "as": "0",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-12T17:30Z",
+      "home": "Manchester City",
+      "away": "Chelsea",
+      "hs": "3",
+      "as": "3",
+      "done": true
+    },
     {
       "date": "2026-12-12T15:00Z",
       "home": "Fulham",
@@ -154,14 +162,6 @@
       "hs": "3",
       "as": "1",
       "done": true
-    },
-    {
-      "date": "2026-12-05T15:00Z",
-      "home": "AFC Bournemouth",
-      "away": "Hull City",
-      "hs": "0",
-      "as": "2",
-      "done": true
     }
   ],
   "table": [
@@ -176,12 +176,12 @@
     },
     {
       "team": "Manchester City",
-      "played": "14",
+      "played": "15",
       "wins": "8",
-      "draws": "3",
+      "draws": "4",
       "losses": "3",
       "gd": "+10",
-      "points": "27"
+      "points": "28"
     },
     {
       "team": "Liverpool",
@@ -221,12 +221,12 @@
     },
     {
       "team": "Chelsea",
-      "played": "14",
+      "played": "15",
       "wins": "7",
-      "draws": "1",
+      "draws": "2",
       "losses": "6",
       "gd": "+3",
-      "points": "22"
+      "points": "23"
     },
     {
       "team": "AFC Bournemouth",

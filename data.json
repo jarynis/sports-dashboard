@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-13T13:45:18.459635+00:00",
+  "updatedAt": "2026-12-13T15:28:57.534417+00:00",
   "fixtures": [
     {
       "date": "2026-12-13T14:00Z",
       "home": "Arsenal",
       "away": "AFC Bournemouth",
-      "hs": "0",
-      "as": "0",
+      "hs": "3",
+      "as": "1",
       "done": false
     },
     {
       "date": "2026-12-13T14:00Z",
       "home": "Brighton & Hove Albion",
       "away": "Everton",
-      "hs": "0",
+      "hs": "2",
       "as": "0",
       "done": false
     },
@@ -21,8 +21,8 @@
       "date": "2026-12-13T14:00Z",
       "home": "Sunderland",
       "away": "Nottingham Forest",
-      "hs": "0",
-      "as": "0",
+      "hs": "2",
+      "as": "2",
       "done": false
     },
     {

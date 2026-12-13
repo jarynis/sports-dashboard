@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-13T19:32:04.897722+00:00",
+  "updatedAt": "2026-12-13T21:19:36.439513+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-13T19:00Z",
-      "home": "Crystal Palace",
-      "away": "Manchester United",
-      "hs": "0",
-      "as": "0",
-      "done": false
-    },
     {
       "date": "2026-12-14T20:00Z",
       "home": "Hull City",
@@ -80,9 +72,25 @@
       "hs": "0",
       "as": "0",
       "done": false
+    },
+    {
+      "date": "2026-12-20T16:30Z",
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "hs": "0",
+      "as": "0",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-13T19:00Z",
+      "home": "Crystal Palace",
+      "away": "Manchester United",
+      "hs": "2",
+      "as": "1",
+      "done": true
+    },
     {
       "date": "2026-12-13T16:30Z",
       "home": "Coventry City",
@@ -153,14 +161,6 @@
       "away": "Arsenal",
       "hs": "1",
       "as": "1",
-      "done": true
-    },
-    {
-      "date": "2026-12-06T14:00Z",
-      "home": "Everton",
-      "away": "Fulham",
-      "hs": "2",
-      "as": "2",
       "done": true
     }
   ],
@@ -329,21 +329,21 @@
     },
     {
       "team": "Manchester United",
-      "played": "14",
+      "played": "15",
       "wins": "2",
       "draws": "5",
-      "losses": "7",
-      "gd": "-12",
+      "losses": "8",
+      "gd": "-13",
       "points": "11"
     },
     {
       "team": "Crystal Palace",
-      "played": "14",
-      "wins": "2",
+      "played": "15",
+      "wins": "3",
       "draws": "2",
       "losses": "10",
-      "gd": "-17",
-      "points": "8"
+      "gd": "-16",
+      "points": "11"
     }
   ]
 }

@@ -1,67 +1,49 @@
 {
-  "updatedAt": "2026-12-13T00:37:57.627349+00:00",
+  "updatedAt": "2026-12-13T03:20:40.802174+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-13T00:00Z",
-      "home": "Washington Wizards",
-      "away": "Charlotte Hornets",
-      "hs": "33",
-      "as": "16",
-      "state": "in",
-      "done": false
-    },
-    {
-      "date": "2026-12-13T00:30Z",
-      "home": "Philadelphia 76ers",
-      "away": "Orlando Magic",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
-      "done": false
-    },
     {
       "date": "2026-12-13T01:00Z",
       "home": "Cleveland Cavaliers",
       "away": "Golden State Warriors",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "91",
+      "as": "105",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-13T01:30Z",
       "home": "Miami Heat",
       "away": "New York Knicks",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "78",
+      "as": "61",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-13T02:00Z",
       "home": "Phoenix Suns",
       "away": "Minnesota Timberwolves",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "48",
+      "as": "71",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-13T02:30Z",
       "home": "Utah Jazz",
       "away": "Denver Nuggets",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "37",
+      "as": "43",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-13T03:00Z",
       "home": "Portland Trail Blazers",
       "away": "Atlanta Hawks",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "14",
+      "as": "2",
+      "state": "in",
       "done": false
     },
     {
@@ -108,9 +90,45 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-14T02:00Z",
+      "home": "Sacramento Kings",
+      "away": "New Orleans Pelicans",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
+    },
+    {
+      "date": "2026-12-15T00:00Z",
+      "home": "Charlotte Hornets",
+      "away": "Toronto Raptors",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-13T00:30Z",
+      "home": "Philadelphia 76ers",
+      "away": "Orlando Magic",
+      "hs": "100",
+      "as": "118",
+      "state": "post",
+      "done": true
+    },
+    {
+      "date": "2026-12-13T00:00Z",
+      "home": "Washington Wizards",
+      "away": "Charlotte Hornets",
+      "hs": "90",
+      "as": "96",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-12T22:00Z",
       "home": "Memphis Grizzlies",
@@ -200,24 +218,6 @@
       "as": "116",
       "state": "post",
       "done": true
-    },
-    {
-      "date": "2026-12-11T00:30Z",
-      "home": "Miami Heat",
-      "away": "Cleveland Cavaliers",
-      "hs": "139",
-      "as": "89",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-11T00:00Z",
-      "home": "Charlotte Hornets",
-      "away": "New York Knicks",
-      "hs": "103",
-      "as": "114",
-      "state": "post",
-      "done": true
     }
   ],
   "table": [
@@ -251,11 +251,11 @@
     {
       "team": "Charlotte Hornets",
       "played": "-",
-      "wins": "5",
+      "wins": "6",
       "draws": "-",
       "losses": "17",
-      "pct": ".227",
-      "streak": "L3"
+      "pct": ".261",
+      "streak": "W1"
     },
     {
       "team": "Chicago Bulls",
@@ -413,20 +413,20 @@
     {
       "team": "Orlando Magic",
       "played": "-",
-      "wins": "11",
+      "wins": "12",
       "draws": "-",
       "losses": "11",
-      "pct": ".500",
-      "streak": "L1"
+      "pct": ".522",
+      "streak": "W1"
     },
     {
       "team": "Philadelphia 76ers",
       "played": "-",
       "wins": "18",
       "draws": "-",
-      "losses": "7",
-      "pct": ".720",
-      "streak": "L2"
+      "losses": "8",
+      "pct": ".692",
+      "streak": "L3"
     },
     {
       "team": "Phoenix Suns",
@@ -487,9 +487,9 @@
       "played": "-",
       "wins": "9",
       "draws": "-",
-      "losses": "15",
-      "pct": ".375",
-      "streak": "W2"
+      "losses": "16",
+      "pct": ".360",
+      "streak": "L1"
     }
   ]
 }

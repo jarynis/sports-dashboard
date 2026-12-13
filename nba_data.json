@@ -1,22 +1,13 @@
 {
-  "updatedAt": "2026-12-12T23:30:10.260107+00:00",
+  "updatedAt": "2026-12-13T00:37:57.627349+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-12T22:00Z",
-      "home": "Memphis Grizzlies",
-      "away": "Milwaukee Bucks",
-      "hs": "76",
-      "as": "55",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-13T00:00Z",
       "home": "Washington Wizards",
       "away": "Charlotte Hornets",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "33",
+      "as": "16",
+      "state": "in",
       "done": false
     },
     {
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-14T00:00Z",
+      "home": "San Antonio Spurs",
+      "away": "LA Clippers",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-12T22:00Z",
+      "home": "Memphis Grizzlies",
+      "away": "Milwaukee Bucks",
+      "hs": "136",
+      "as": "103",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-12T01:00Z",
       "home": "Boston Celtics",
@@ -207,15 +216,6 @@
       "away": "New York Knicks",
       "hs": "103",
       "as": "114",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-11T00:00Z",
-      "home": "Orlando Magic",
-      "away": "Chicago Bulls",
-      "hs": "101",
-      "as": "106",
       "state": "post",
       "done": true
     }
@@ -350,11 +350,11 @@
     {
       "team": "Memphis Grizzlies",
       "played": "-",
-      "wins": "16",
+      "wins": "17",
       "draws": "-",
       "losses": "9",
-      "pct": ".640",
-      "streak": "L1"
+      "pct": ".654",
+      "streak": "W1"
     },
     {
       "team": "Miami Heat",
@@ -370,9 +370,9 @@
       "played": "-",
       "wins": "5",
       "draws": "-",
-      "losses": "20",
-      "pct": ".200",
-      "streak": "L2"
+      "losses": "21",
+      "pct": ".192",
+      "streak": "L3"
     },
     {
       "team": "Minnesota Timberwolves",

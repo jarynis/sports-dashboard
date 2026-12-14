@@ -1,21 +1,12 @@
 {
-  "updatedAt": "2026-12-14T02:27:11.541970+00:00",
+  "updatedAt": "2026-12-14T04:17:16.453304+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-14T00:00Z",
-      "home": "San Antonio Spurs",
-      "away": "LA Clippers",
-      "hs": "97",
-      "as": "95",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-14T02:00Z",
       "home": "Sacramento Kings",
       "away": "New Orleans Pelicans",
-      "hs": "20",
-      "as": "15",
+      "hs": "96",
+      "as": "109",
       "state": "in",
       "done": false
     },
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-15T03:00Z",
+      "home": "Los Angeles Lakers",
+      "away": "New Orleans Pelicans",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-14T00:00Z",
+      "home": "San Antonio Spurs",
+      "away": "LA Clippers",
+      "hs": "111",
+      "as": "106",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-13T23:00Z",
       "home": "Chicago Bulls",
@@ -207,15 +216,6 @@
       "away": "Charlotte Hornets",
       "hs": "90",
       "as": "96",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-12T22:00Z",
-      "home": "Memphis Grizzlies",
-      "away": "Milwaukee Bucks",
-      "hs": "136",
-      "as": "103",
       "state": "post",
       "done": true
     }
@@ -334,9 +334,9 @@
       "played": "-",
       "wins": "5",
       "draws": "-",
-      "losses": "18",
-      "pct": ".217",
-      "streak": "L3"
+      "losses": "19",
+      "pct": ".208",
+      "streak": "L4"
     },
     {
       "team": "Los Angeles Lakers",
@@ -458,11 +458,11 @@
     {
       "team": "San Antonio Spurs",
       "played": "-",
-      "wins": "20",
+      "wins": "21",
       "draws": "-",
       "losses": "5",
-      "pct": ".800",
-      "streak": "W3"
+      "pct": ".808",
+      "streak": "W4"
     },
     {
       "team": "Toronto Raptors",

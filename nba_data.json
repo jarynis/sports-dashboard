@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-14T04:17:16.453304+00:00",
+  "updatedAt": "2026-12-14T06:36:49.345849+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-14T02:00Z",
-      "home": "Sacramento Kings",
-      "away": "New Orleans Pelicans",
-      "hs": "96",
-      "as": "109",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-15T00:00Z",
       "home": "Charlotte Hornets",
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-16T01:00Z",
+      "home": "Cleveland Cavaliers",
+      "away": "San Antonio Spurs",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-14T02:00Z",
+      "home": "Sacramento Kings",
+      "away": "New Orleans Pelicans",
+      "hs": "110",
+      "as": "122",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-14T00:00Z",
       "home": "San Antonio Spurs",
@@ -207,15 +216,6 @@
       "away": "Orlando Magic",
       "hs": "100",
       "as": "118",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-13T00:00Z",
-      "home": "Washington Wizards",
-      "away": "Charlotte Hornets",
-      "hs": "90",
-      "as": "96",
       "state": "post",
       "done": true
     }
@@ -386,11 +386,11 @@
     {
       "team": "New Orleans Pelicans",
       "played": "-",
-      "wins": "7",
+      "wins": "8",
       "draws": "-",
       "losses": "18",
-      "pct": ".280",
-      "streak": "L3"
+      "pct": ".308",
+      "streak": "W1"
     },
     {
       "team": "New York Knicks",
@@ -451,9 +451,9 @@
       "played": "-",
       "wins": "3",
       "draws": "-",
-      "losses": "20",
-      "pct": ".130",
-      "streak": "W1"
+      "losses": "21",
+      "pct": ".125",
+      "streak": "L1"
     },
     {
       "team": "San Antonio Spurs",

@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T18:41:07.847831+00:00",
+  "updatedAt": "2026-12-14T20:40:42.472327+00:00",
   "fixtures": [
     {
       "date": "2026-12-14T20:00Z",
       "home": "Hull City",
       "away": "Tottenham Hotspur",
-      "hs": "0",
+      "hs": "2",
       "as": "0",
       "done": false
     },

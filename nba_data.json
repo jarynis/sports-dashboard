@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-16T06:14:17.678652+00:00",
+  "updatedAt": "2026-12-16T07:37:44.571275+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-16T04:00Z",
-      "home": "Portland Trail Blazers",
-      "away": "Denver Nuggets",
-      "hs": "73",
-      "as": "96",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-17T00:00Z",
       "home": "Boston Celtics",
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-17T01:30Z",
+      "home": "Houston Rockets",
+      "away": "Milwaukee Bucks",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-16T04:00Z",
+      "home": "Portland Trail Blazers",
+      "away": "Denver Nuggets",
+      "hs": "111",
+      "as": "120",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-16T01:00Z",
       "home": "Cleveland Cavaliers",
@@ -209,15 +218,6 @@
       "as": "108",
       "state": "post",
       "done": true
-    },
-    {
-      "date": "2026-12-15T00:00Z",
-      "home": "Orlando Magic",
-      "away": "Philadelphia 76ers",
-      "hs": "133",
-      "as": "101",
-      "state": "post",
-      "done": true
     }
   ],
   "table": [
@@ -287,11 +287,11 @@
     {
       "team": "Denver Nuggets",
       "played": "-",
-      "wins": "13",
+      "wins": "14",
       "draws": "-",
       "losses": "10",
-      "pct": ".565",
-      "streak": "W1"
+      "pct": ".583",
+      "streak": "W2"
     },
     {
       "team": "Detroit Pistons",
@@ -442,9 +442,9 @@
       "played": "-",
       "wins": "15",
       "draws": "-",
-      "losses": "10",
-      "pct": ".600",
-      "streak": "L3"
+      "losses": "11",
+      "pct": ".577",
+      "streak": "L4"
     },
     {
       "team": "Sacramento Kings",

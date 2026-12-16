@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-16T04:17:18.667423+00:00",
+  "updatedAt": "2026-12-16T05:15:16.143303+00:00",
   "fixtures": [
     {
       "date": "2026-12-16T04:00Z",
       "home": "Portland Trail Blazers",
       "away": "Denver Nuggets",
-      "hs": "9",
-      "as": "2",
+      "hs": "45",
+      "as": "56",
       "state": "in",
       "done": false
     },

@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-16T01:42:39.150687+00:00",
+  "updatedAt": "2026-12-16T03:14:55.958666+00:00",
   "fixtures": [
     {
       "date": "2026-12-16T01:00Z",
       "home": "Cleveland Cavaliers",
       "away": "San Antonio Spurs",
-      "hs": "34",
-      "as": "34",
+      "hs": "92",
+      "as": "95",
       "state": "in",
       "done": false
     },

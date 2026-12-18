@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-18T03:18:36.111875+00:00",
+  "updatedAt": "2026-12-18T04:21:15.161097+00:00",
   "fixtures": [
     {
       "date": "2026-12-18T02:00Z",
       "home": "Denver Nuggets",
       "away": "Atlanta Hawks",
-      "hs": "66",
-      "as": "56",
+      "hs": "109",
+      "as": "118",
       "state": "in",
       "done": false
     },

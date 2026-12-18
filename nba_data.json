@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-18T01:34:41.568890+00:00",
+  "updatedAt": "2026-12-18T02:17:22.577928+00:00",
   "fixtures": [
     {
       "date": "2026-12-18T00:00Z",
       "home": "Indiana Pacers",
       "away": "Portland Trail Blazers",
-      "hs": "59",
-      "as": "70",
+      "hs": "84",
+      "as": "96",
       "state": "in",
       "done": false
     },
@@ -14,8 +14,8 @@
       "date": "2026-12-18T00:00Z",
       "home": "Philadelphia 76ers",
       "away": "Dallas Mavericks",
-      "hs": "69",
-      "as": "74",
+      "hs": "105",
+      "as": "104",
       "state": "in",
       "done": false
     },
@@ -23,9 +23,9 @@
       "date": "2026-12-18T02:00Z",
       "home": "Denver Nuggets",
       "away": "Atlanta Hawks",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "14",
+      "as": "11",
+      "state": "in",
       "done": false
     },
     {

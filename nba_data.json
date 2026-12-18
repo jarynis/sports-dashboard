@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-18T04:21:15.161097+00:00",
+  "updatedAt": "2026-12-18T05:17:30.514704+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-18T02:00Z",
-      "home": "Denver Nuggets",
-      "away": "Atlanta Hawks",
-      "hs": "109",
-      "as": "118",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-19T00:00Z",
       "home": "Charlotte Hornets",
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-19T01:00Z",
+      "home": "San Antonio Spurs",
+      "away": "Chicago Bulls",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-18T02:00Z",
+      "home": "Denver Nuggets",
+      "away": "Atlanta Hawks",
+      "hs": "115",
+      "as": "122",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-18T00:00Z",
       "home": "Indiana Pacers",
@@ -209,26 +218,17 @@
       "as": "114",
       "state": "post",
       "done": true
-    },
-    {
-      "date": "2026-12-17T00:00Z",
-      "home": "Charlotte Hornets",
-      "away": "LA Clippers",
-      "hs": "109",
-      "as": "86",
-      "state": "post",
-      "done": true
     }
   ],
   "table": [
     {
       "team": "Atlanta Hawks",
       "played": "-",
-      "wins": "15",
+      "wins": "16",
       "draws": "-",
       "losses": "10",
-      "pct": ".600",
-      "streak": "L1"
+      "pct": ".615",
+      "streak": "W1"
     },
     {
       "team": "Boston Celtics",
@@ -289,9 +289,9 @@
       "played": "-",
       "wins": "14",
       "draws": "-",
-      "losses": "10",
-      "pct": ".583",
-      "streak": "W2"
+      "losses": "11",
+      "pct": ".560",
+      "streak": "L1"
     },
     {
       "team": "Detroit Pistons",

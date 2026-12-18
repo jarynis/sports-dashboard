@@ -1,30 +1,12 @@
 {
-  "updatedAt": "2026-12-18T02:17:22.577928+00:00",
+  "updatedAt": "2026-12-18T03:18:36.111875+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-18T00:00Z",
-      "home": "Indiana Pacers",
-      "away": "Portland Trail Blazers",
-      "hs": "84",
-      "as": "96",
-      "state": "in",
-      "done": false
-    },
-    {
-      "date": "2026-12-18T00:00Z",
-      "home": "Philadelphia 76ers",
-      "away": "Dallas Mavericks",
-      "hs": "105",
-      "as": "104",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-18T02:00Z",
       "home": "Denver Nuggets",
       "away": "Atlanta Hawks",
-      "hs": "14",
-      "as": "11",
+      "hs": "66",
+      "as": "56",
       "state": "in",
       "done": false
     },
@@ -108,9 +90,45 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-19T01:00Z",
+      "home": "Minnesota Timberwolves",
+      "away": "Los Angeles Lakers",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
+    },
+    {
+      "date": "2026-12-19T01:00Z",
+      "home": "New Orleans Pelicans",
+      "away": "Sacramento Kings",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-18T00:00Z",
+      "home": "Indiana Pacers",
+      "away": "Portland Trail Blazers",
+      "hs": "100",
+      "as": "108",
+      "state": "post",
+      "done": true
+    },
+    {
+      "date": "2026-12-18T00:00Z",
+      "home": "Philadelphia 76ers",
+      "away": "Dallas Mavericks",
+      "hs": "111",
+      "as": "108",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-17T02:47Z",
       "home": "Minnesota Timberwolves",
@@ -200,24 +218,6 @@
       "as": "86",
       "state": "post",
       "done": true
-    },
-    {
-      "date": "2026-12-17T00:00Z",
-      "home": "Detroit Pistons",
-      "away": "Phoenix Suns",
-      "hs": "108",
-      "as": "120",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-17T00:00Z",
-      "home": "Indiana Pacers",
-      "away": "Golden State Warriors",
-      "hs": "129",
-      "as": "106",
-      "state": "post",
-      "done": true
     }
   ],
   "table": [
@@ -280,9 +280,9 @@
       "played": "-",
       "wins": "15",
       "draws": "-",
-      "losses": "10",
-      "pct": ".600",
-      "streak": "W3"
+      "losses": "11",
+      "pct": ".577",
+      "streak": "L1"
     },
     {
       "team": "Denver Nuggets",
@@ -325,9 +325,9 @@
       "played": "-",
       "wins": "11",
       "draws": "-",
-      "losses": "15",
-      "pct": ".423",
-      "streak": "W2"
+      "losses": "16",
+      "pct": ".407",
+      "streak": "L1"
     },
     {
       "team": "LA Clippers",
@@ -422,11 +422,11 @@
     {
       "team": "Philadelphia 76ers",
       "played": "-",
-      "wins": "18",
+      "wins": "19",
       "draws": "-",
       "losses": "9",
-      "pct": ".667",
-      "streak": "L4"
+      "pct": ".679",
+      "streak": "W1"
     },
     {
       "team": "Phoenix Suns",
@@ -440,11 +440,11 @@
     {
       "team": "Portland Trail Blazers",
       "played": "-",
-      "wins": "15",
+      "wins": "16",
       "draws": "-",
       "losses": "11",
-      "pct": ".577",
-      "streak": "L4"
+      "pct": ".593",
+      "streak": "W1"
     },
     {
       "team": "Sacramento Kings",

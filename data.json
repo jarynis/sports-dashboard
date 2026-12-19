@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-19T18:55:32.535830+00:00",
+  "updatedAt": "2026-12-19T19:47:19.677516+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-19T17:30Z",
-      "home": "Liverpool",
-      "away": "Tottenham Hotspur",
-      "hs": "1",
-      "as": "1",
-      "done": false
-    },
     {
       "date": "2026-12-20T14:00Z",
       "home": "Brighton & Hove Albion",
@@ -80,9 +72,25 @@
       "hs": "0",
       "as": "0",
       "done": false
+    },
+    {
+      "date": "2026-12-26T15:00Z",
+      "home": "Tottenham Hotspur",
+      "away": "AFC Bournemouth",
+      "hs": "0",
+      "as": "0",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-19T17:30Z",
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "hs": "2",
+      "as": "1",
+      "done": true
+    },
     {
       "date": "2026-12-19T15:00Z",
       "home": "AFC Bournemouth",
@@ -154,14 +162,6 @@
       "hs": "2",
       "as": "1",
       "done": true
-    },
-    {
-      "date": "2026-12-13T14:00Z",
-      "home": "Sunderland",
-      "away": "Nottingham Forest",
-      "hs": "2",
-      "as": "2",
-      "done": true
     }
   ],
   "table": [
@@ -184,6 +184,15 @@
       "points": "31"
     },
     {
+      "team": "Liverpool",
+      "played": "16",
+      "wins": "8",
+      "draws": "5",
+      "losses": "3",
+      "gd": "+7",
+      "points": "29"
+    },
+    {
       "team": "Brighton & Hove Albion",
       "played": "15",
       "wins": "8",
@@ -200,15 +209,6 @@
       "losses": "3",
       "gd": "+10",
       "points": "27"
-    },
-    {
-      "team": "Liverpool",
-      "played": "15",
-      "wins": "7",
-      "draws": "5",
-      "losses": "3",
-      "gd": "+6",
-      "points": "26"
     },
     {
       "team": "Brentford",
@@ -266,11 +266,11 @@
     },
     {
       "team": "Tottenham Hotspur",
-      "played": "15",
+      "played": "16",
       "wins": "5",
       "draws": "5",
-      "losses": "5",
-      "gd": "+1",
+      "losses": "6",
+      "gd": "0",
       "points": "20"
     },
     {

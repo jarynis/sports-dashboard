@@ -1,60 +1,6 @@
 {
-  "updatedAt": "2026-12-19T03:13:29.305606+00:00",
+  "updatedAt": "2026-12-19T04:15:22.773181+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-19T01:00Z",
-      "home": "Miami Heat",
-      "away": "LA Clippers",
-      "hs": "106",
-      "as": "94",
-      "state": "in",
-      "done": false
-    },
-    {
-      "date": "2026-12-19T01:00Z",
-      "home": "Memphis Grizzlies",
-      "away": "Houston Rockets",
-      "hs": "94",
-      "as": "118",
-      "state": "in",
-      "done": false
-    },
-    {
-      "date": "2026-12-19T01:00Z",
-      "home": "Milwaukee Bucks",
-      "away": "Phoenix Suns",
-      "hs": "101",
-      "as": "113",
-      "state": "in",
-      "done": false
-    },
-    {
-      "date": "2026-12-19T01:00Z",
-      "home": "Minnesota Timberwolves",
-      "away": "Los Angeles Lakers",
-      "hs": "101",
-      "as": "106",
-      "state": "in",
-      "done": false
-    },
-    {
-      "date": "2026-12-19T01:00Z",
-      "home": "New Orleans Pelicans",
-      "away": "Sacramento Kings",
-      "hs": "101",
-      "as": "105",
-      "state": "in",
-      "done": false
-    },
-    {
-      "date": "2026-12-19T01:00Z",
-      "home": "San Antonio Spurs",
-      "away": "Chicago Bulls",
-      "hs": "96",
-      "as": "99",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-19T23:00Z",
       "home": "Charlotte Hornets",
@@ -108,9 +54,117 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-20T21:00Z",
+      "home": "Memphis Grizzlies",
+      "away": "Phoenix Suns",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
+    },
+    {
+      "date": "2026-12-20T23:00Z",
+      "home": "Cleveland Cavaliers",
+      "away": "Utah Jazz",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
+    },
+    {
+      "date": "2026-12-20T23:00Z",
+      "home": "Miami Heat",
+      "away": "Sacramento Kings",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
+    },
+    {
+      "date": "2026-12-21T00:00Z",
+      "home": "Atlanta Hawks",
+      "away": "Oklahoma City Thunder",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
+    },
+    {
+      "date": "2026-12-21T00:00Z",
+      "home": "New Orleans Pelicans",
+      "away": "San Antonio Spurs",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
+    },
+    {
+      "date": "2026-12-21T01:00Z",
+      "home": "Boston Celtics",
+      "away": "Detroit Pistons",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-19T01:00Z",
+      "home": "Miami Heat",
+      "away": "LA Clippers",
+      "hs": "117",
+      "as": "106",
+      "state": "post",
+      "done": true
+    },
+    {
+      "date": "2026-12-19T01:00Z",
+      "home": "Memphis Grizzlies",
+      "away": "Houston Rockets",
+      "hs": "104",
+      "as": "131",
+      "state": "post",
+      "done": true
+    },
+    {
+      "date": "2026-12-19T01:00Z",
+      "home": "Milwaukee Bucks",
+      "away": "Phoenix Suns",
+      "hs": "113",
+      "as": "119",
+      "state": "post",
+      "done": true
+    },
+    {
+      "date": "2026-12-19T01:00Z",
+      "home": "Minnesota Timberwolves",
+      "away": "Los Angeles Lakers",
+      "hs": "116",
+      "as": "131",
+      "state": "post",
+      "done": true
+    },
+    {
+      "date": "2026-12-19T01:00Z",
+      "home": "New Orleans Pelicans",
+      "away": "Sacramento Kings",
+      "hs": "112",
+      "as": "123",
+      "state": "post",
+      "done": true
+    },
+    {
+      "date": "2026-12-19T01:00Z",
+      "home": "San Antonio Spurs",
+      "away": "Chicago Bulls",
+      "hs": "107",
+      "as": "111",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-19T00:30Z",
       "home": "Boston Celtics",
@@ -164,60 +218,6 @@
       "as": "112",
       "state": "post",
       "done": true
-    },
-    {
-      "date": "2026-12-18T02:00Z",
-      "home": "Denver Nuggets",
-      "away": "Atlanta Hawks",
-      "hs": "115",
-      "as": "122",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-18T00:00Z",
-      "home": "Indiana Pacers",
-      "away": "Portland Trail Blazers",
-      "hs": "100",
-      "as": "108",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-18T00:00Z",
-      "home": "Philadelphia 76ers",
-      "away": "Dallas Mavericks",
-      "hs": "111",
-      "as": "108",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-17T02:47Z",
-      "home": "Minnesota Timberwolves",
-      "away": "Los Angeles Lakers",
-      "hs": "118",
-      "as": "121",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-17T01:30Z",
-      "home": "Houston Rockets",
-      "away": "Milwaukee Bucks",
-      "hs": "122",
-      "as": "111",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-17T01:00Z",
-      "home": "Chicago Bulls",
-      "away": "Utah Jazz",
-      "hs": "131",
-      "as": "96",
-      "state": "post",
-      "done": true
     }
   ],
   "table": [
@@ -260,11 +260,11 @@
     {
       "team": "Chicago Bulls",
       "played": "-",
-      "wins": "11",
+      "wins": "12",
       "draws": "-",
       "losses": "15",
-      "pct": ".423",
-      "streak": "W1"
+      "pct": ".444",
+      "streak": "W2"
     },
     {
       "team": "Cleveland Cavaliers",
@@ -314,11 +314,11 @@
     {
       "team": "Houston Rockets",
       "played": "-",
-      "wins": "20",
+      "wins": "21",
       "draws": "-",
       "losses": "7",
-      "pct": ".741",
-      "streak": "W1"
+      "pct": ".750",
+      "streak": "W2"
     },
     {
       "team": "Indiana Pacers",
@@ -334,63 +334,63 @@
       "played": "-",
       "wins": "5",
       "draws": "-",
-      "losses": "20",
-      "pct": ".200",
-      "streak": "L5"
+      "losses": "21",
+      "pct": ".192",
+      "streak": "L6"
     },
     {
       "team": "Los Angeles Lakers",
       "played": "-",
-      "wins": "20",
+      "wins": "21",
       "draws": "-",
       "losses": "6",
-      "pct": ".769",
-      "streak": "W2"
+      "pct": ".778",
+      "streak": "W3"
     },
     {
       "team": "Memphis Grizzlies",
       "played": "-",
       "wins": "19",
       "draws": "-",
-      "losses": "9",
-      "pct": ".679",
-      "streak": "W3"
+      "losses": "10",
+      "pct": ".655",
+      "streak": "L1"
     },
     {
       "team": "Miami Heat",
       "played": "-",
-      "wins": "17",
+      "wins": "18",
       "draws": "-",
       "losses": "9",
-      "pct": ".654",
-      "streak": "L1"
+      "pct": ".667",
+      "streak": "W1"
     },
     {
       "team": "Milwaukee Bucks",
       "played": "-",
       "wins": "5",
       "draws": "-",
-      "losses": "23",
-      "pct": ".179",
-      "streak": "L5"
+      "losses": "24",
+      "pct": ".172",
+      "streak": "L6"
     },
     {
       "team": "Minnesota Timberwolves",
       "played": "-",
       "wins": "20",
       "draws": "-",
-      "losses": "8",
-      "pct": ".714",
-      "streak": "L1"
+      "losses": "9",
+      "pct": ".690",
+      "streak": "L2"
     },
     {
       "team": "New Orleans Pelicans",
       "played": "-",
       "wins": "8",
       "draws": "-",
-      "losses": "20",
-      "pct": ".286",
-      "streak": "L2"
+      "losses": "21",
+      "pct": ".276",
+      "streak": "L3"
     },
     {
       "team": "New York Knicks",
@@ -431,11 +431,11 @@
     {
       "team": "Phoenix Suns",
       "played": "-",
-      "wins": "12",
+      "wins": "13",
       "draws": "-",
       "losses": "14",
-      "pct": ".462",
-      "streak": "W2"
+      "pct": ".481",
+      "streak": "W3"
     },
     {
       "team": "Portland Trail Blazers",
@@ -449,20 +449,20 @@
     {
       "team": "Sacramento Kings",
       "played": "-",
-      "wins": "3",
+      "wins": "4",
       "draws": "-",
       "losses": "22",
-      "pct": ".120",
-      "streak": "L2"
+      "pct": ".154",
+      "streak": "W1"
     },
     {
       "team": "San Antonio Spurs",
       "played": "-",
       "wins": "23",
       "draws": "-",
-      "losses": "5",
-      "pct": ".821",
-      "streak": "W6"
+      "losses": "6",
+      "pct": ".793",
+      "streak": "L1"
     },
     {
       "team": "Toronto Raptors",

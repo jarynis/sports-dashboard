@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T11:46:47.432998+00:00",
+  "updatedAt": "2026-12-19T13:01:47.813605+00:00",
   "fixtures": [
     {
       "date": "2026-12-19T12:30Z",
       "home": "Brentford",
       "away": "Newcastle United",
-      "hs": "0",
+      "hs": "1",
       "as": "0",
       "done": false
     },

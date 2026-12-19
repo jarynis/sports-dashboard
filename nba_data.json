@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-19T22:59:14.172250+00:00",
+  "updatedAt": "2026-12-19T23:55:23.112318+00:00",
   "fixtures": [
     {
       "date": "2026-12-19T23:00Z",
       "home": "Charlotte Hornets",
       "away": "Portland Trail Blazers",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "44",
+      "as": "41",
+      "state": "in",
       "done": false
     },
     {

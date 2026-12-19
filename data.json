@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-19T13:51:48.642483+00:00",
+  "updatedAt": "2026-12-19T14:47:57.567887+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-19T12:30Z",
-      "home": "Brentford",
-      "away": "Newcastle United",
-      "hs": "1",
-      "as": "4",
-      "done": false
-    },
     {
       "date": "2026-12-19T15:00Z",
       "home": "AFC Bournemouth",
@@ -80,9 +72,25 @@
       "hs": "0",
       "as": "0",
       "done": false
+    },
+    {
+      "date": "2026-12-26T12:30Z",
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "hs": "0",
+      "as": "0",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-19T12:30Z",
+      "home": "Brentford",
+      "away": "Newcastle United",
+      "hs": "1",
+      "as": "4",
+      "done": true
+    },
     {
       "date": "2026-12-14T20:00Z",
       "home": "Hull City",
@@ -154,14 +162,6 @@
       "hs": "0",
       "as": "3",
       "done": true
-    },
-    {
-      "date": "2026-12-12T15:00Z",
-      "home": "Liverpool",
-      "away": "Leeds United",
-      "hs": "0",
-      "as": "0",
-      "done": true
     }
   ],
   "table": [
@@ -203,11 +203,20 @@
     },
     {
       "team": "Brentford",
-      "played": "15",
+      "played": "16",
       "wins": "6",
       "draws": "7",
-      "losses": "2",
-      "gd": "+15",
+      "losses": "3",
+      "gd": "+12",
+      "points": "25"
+    },
+    {
+      "team": "Newcastle United",
+      "played": "16",
+      "wins": "7",
+      "draws": "4",
+      "losses": "5",
+      "gd": "+4",
       "points": "25"
     },
     {
@@ -244,15 +253,6 @@
       "draws": "7",
       "losses": "3",
       "gd": "+4",
-      "points": "22"
-    },
-    {
-      "team": "Newcastle United",
-      "played": "15",
-      "wins": "6",
-      "draws": "4",
-      "losses": "5",
-      "gd": "+1",
       "points": "22"
     },
     {

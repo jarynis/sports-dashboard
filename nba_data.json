@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-19T01:33:40.831147+00:00",
+  "updatedAt": "2026-12-19T02:15:30.641925+00:00",
   "fixtures": [
     {
       "date": "2026-12-19T00:00Z",
       "home": "Charlotte Hornets",
       "away": "Oklahoma City Thunder",
-      "hs": "79",
-      "as": "69",
+      "hs": "118",
+      "as": "107",
       "state": "in",
       "done": false
     },
@@ -14,8 +14,8 @@
       "date": "2026-12-19T00:00Z",
       "home": "Washington Wizards",
       "away": "New York Knicks",
-      "hs": "64",
-      "as": "61",
+      "hs": "102",
+      "as": "94",
       "state": "in",
       "done": false
     },
@@ -23,8 +23,8 @@
       "date": "2026-12-19T00:00Z",
       "home": "Toronto Raptors",
       "away": "Golden State Warriors",
-      "hs": "56",
-      "as": "50",
+      "hs": "90",
+      "as": "97",
       "state": "in",
       "done": false
     },
@@ -32,8 +32,8 @@
       "date": "2026-12-19T00:30Z",
       "home": "Boston Celtics",
       "away": "Utah Jazz",
-      "hs": "61",
-      "as": "43",
+      "hs": "106",
+      "as": "67",
       "state": "in",
       "done": false
     },
@@ -41,8 +41,8 @@
       "date": "2026-12-19T00:30Z",
       "home": "Brooklyn Nets",
       "away": "Orlando Magic",
-      "hs": "52",
-      "as": "46",
+      "hs": "70",
+      "as": "73",
       "state": "in",
       "done": false
     },
@@ -50,8 +50,8 @@
       "date": "2026-12-19T00:30Z",
       "home": "Detroit Pistons",
       "away": "Cleveland Cavaliers",
-      "hs": "55",
-      "as": "45",
+      "hs": "75",
+      "as": "70",
       "state": "in",
       "done": false
     },
@@ -59,8 +59,8 @@
       "date": "2026-12-19T01:00Z",
       "home": "Miami Heat",
       "away": "LA Clippers",
-      "hs": "21",
-      "as": "25",
+      "hs": "58",
+      "as": "53",
       "state": "in",
       "done": false
     },
@@ -68,8 +68,8 @@
       "date": "2026-12-19T01:00Z",
       "home": "Memphis Grizzlies",
       "away": "Houston Rockets",
-      "hs": "5",
-      "as": "23",
+      "hs": "49",
+      "as": "67",
       "state": "in",
       "done": false
     },
@@ -77,8 +77,8 @@
       "date": "2026-12-19T01:00Z",
       "home": "Milwaukee Bucks",
       "away": "Phoenix Suns",
-      "hs": "24",
-      "as": "24",
+      "hs": "45",
+      "as": "60",
       "state": "in",
       "done": false
     },
@@ -86,8 +86,8 @@
       "date": "2026-12-19T01:00Z",
       "home": "Minnesota Timberwolves",
       "away": "Los Angeles Lakers",
-      "hs": "28",
-      "as": "22",
+      "hs": "60",
+      "as": "66",
       "state": "in",
       "done": false
     },
@@ -95,8 +95,8 @@
       "date": "2026-12-19T01:00Z",
       "home": "New Orleans Pelicans",
       "away": "Sacramento Kings",
-      "hs": "22",
-      "as": "27",
+      "hs": "57",
+      "as": "59",
       "state": "in",
       "done": false
     },
@@ -104,8 +104,8 @@
       "date": "2026-12-19T01:00Z",
       "home": "San Antonio Spurs",
       "away": "Chicago Bulls",
-      "hs": "16",
-      "as": "19",
+      "hs": "50",
+      "as": "46",
       "state": "in",
       "done": false
     }

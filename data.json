@@ -1,30 +1,6 @@
 {
-  "updatedAt": "2026-12-19T16:52:09.666853+00:00",
+  "updatedAt": "2026-12-19T17:43:56.026647+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-19T15:00Z",
-      "home": "AFC Bournemouth",
-      "away": "Coventry City",
-      "hs": "1",
-      "as": "1",
-      "done": false
-    },
-    {
-      "date": "2026-12-19T15:00Z",
-      "home": "Leeds United",
-      "away": "Fulham",
-      "hs": "2",
-      "as": "0",
-      "done": false
-    },
-    {
-      "date": "2026-12-19T15:00Z",
-      "home": "Manchester City",
-      "away": "Hull City",
-      "hs": "2",
-      "as": "1",
-      "done": false
-    },
     {
       "date": "2026-12-19T17:30Z",
       "home": "Liverpool",
@@ -80,9 +56,57 @@
       "hs": "0",
       "as": "0",
       "done": false
+    },
+    {
+      "date": "2026-12-26T15:00Z",
+      "home": "Everton",
+      "away": "Sunderland",
+      "hs": "0",
+      "as": "0",
+      "done": false
+    },
+    {
+      "date": "2026-12-26T15:00Z",
+      "home": "Fulham",
+      "away": "Brighton & Hove Albion",
+      "hs": "0",
+      "as": "0",
+      "done": false
+    },
+    {
+      "date": "2026-12-26T15:00Z",
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "hs": "0",
+      "as": "0",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-19T15:00Z",
+      "home": "AFC Bournemouth",
+      "away": "Coventry City",
+      "hs": "1",
+      "as": "1",
+      "done": true
+    },
+    {
+      "date": "2026-12-19T15:00Z",
+      "home": "Leeds United",
+      "away": "Fulham",
+      "hs": "3",
+      "as": "0",
+      "done": true
+    },
+    {
+      "date": "2026-12-19T15:00Z",
+      "home": "Manchester City",
+      "away": "Hull City",
+      "hs": "2",
+      "as": "1",
+      "done": true
+    },
     {
       "date": "2026-12-19T12:30Z",
       "home": "Brentford",
@@ -138,30 +162,6 @@
       "hs": "2",
       "as": "2",
       "done": true
-    },
-    {
-      "date": "2026-12-12T17:30Z",
-      "home": "Manchester City",
-      "away": "Chelsea",
-      "hs": "3",
-      "as": "3",
-      "done": true
-    },
-    {
-      "date": "2026-12-12T15:00Z",
-      "home": "Fulham",
-      "away": "Brentford",
-      "hs": "0",
-      "as": "2",
-      "done": true
-    },
-    {
-      "date": "2026-12-12T15:00Z",
-      "home": "Ipswich Town",
-      "away": "Newcastle United",
-      "hs": "0",
-      "as": "3",
-      "done": true
     }
   ],
   "table": [
@@ -176,12 +176,12 @@
     },
     {
       "team": "Manchester City",
-      "played": "15",
-      "wins": "8",
+      "played": "16",
+      "wins": "9",
       "draws": "4",
       "losses": "3",
-      "gd": "+10",
-      "points": "28"
+      "gd": "+11",
+      "points": "31"
     },
     {
       "team": "Brighton & Hove Albion",
@@ -190,6 +190,15 @@
       "draws": "3",
       "losses": "4",
       "gd": "+17",
+      "points": "27"
+    },
+    {
+      "team": "Leeds United",
+      "played": "16",
+      "wins": "7",
+      "draws": "6",
+      "losses": "3",
+      "gd": "+10",
       "points": "27"
     },
     {
@@ -221,20 +230,11 @@
     },
     {
       "team": "Hull City",
-      "played": "15",
+      "played": "16",
       "wins": "6",
       "draws": "6",
-      "losses": "3",
-      "gd": "+7",
-      "points": "24"
-    },
-    {
-      "team": "Leeds United",
-      "played": "15",
-      "wins": "6",
-      "draws": "6",
-      "losses": "3",
-      "gd": "+7",
+      "losses": "4",
+      "gd": "+6",
       "points": "24"
     },
     {
@@ -247,21 +247,21 @@
       "points": "23"
     },
     {
+      "team": "AFC Bournemouth",
+      "played": "16",
+      "wins": "6",
+      "draws": "5",
+      "losses": "5",
+      "gd": "0",
+      "points": "23"
+    },
+    {
       "team": "Aston Villa",
       "played": "15",
       "wins": "5",
       "draws": "7",
       "losses": "3",
       "gd": "+4",
-      "points": "22"
-    },
-    {
-      "team": "AFC Bournemouth",
-      "played": "15",
-      "wins": "6",
-      "draws": "4",
-      "losses": "5",
-      "gd": "0",
       "points": "22"
     },
     {
@@ -283,6 +283,15 @@
       "points": "18"
     },
     {
+      "team": "Coventry City",
+      "played": "16",
+      "wins": "5",
+      "draws": "1",
+      "losses": "10",
+      "gd": "-17",
+      "points": "16"
+    },
+    {
       "team": "Nottingham Forest",
       "played": "15",
       "wins": "3",
@@ -292,21 +301,12 @@
       "points": "15"
     },
     {
-      "team": "Coventry City",
-      "played": "15",
-      "wins": "5",
-      "draws": "0",
-      "losses": "10",
-      "gd": "-17",
-      "points": "15"
-    },
-    {
       "team": "Fulham",
-      "played": "15",
+      "played": "16",
       "wins": "2",
       "draws": "7",
-      "losses": "6",
-      "gd": "-5",
+      "losses": "7",
+      "gd": "-8",
       "points": "13"
     },
     {

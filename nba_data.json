@@ -1,31 +1,31 @@
 {
-  "updatedAt": "2026-12-20T20:03:04.349137+00:00",
+  "updatedAt": "2026-12-20T21:22:05.145516+00:00",
   "fixtures": [
     {
       "date": "2026-12-20T20:00Z",
       "home": "Brooklyn Nets",
       "away": "Washington Wizards",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "51",
+      "as": "49",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-20T20:30Z",
       "home": "Toronto Raptors",
       "away": "Houston Rockets",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "36",
+      "as": "40",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-20T21:00Z",
       "home": "Memphis Grizzlies",
       "away": "Phoenix Suns",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "9",
+      "as": "7",
+      "state": "in",
       "done": false
     },
     {

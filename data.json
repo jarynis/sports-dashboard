@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-20T17:59:35.972272+00:00",
+  "updatedAt": "2026-12-20T19:00:31.847383+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-20T16:30Z",
-      "home": "Arsenal",
-      "away": "Manchester United",
-      "hs": "3",
-      "as": "2",
-      "done": false
-    },
     {
       "date": "2026-12-21T20:00Z",
       "home": "Chelsea",
@@ -80,9 +72,25 @@
       "hs": "0",
       "as": "0",
       "done": false
+    },
+    {
+      "date": "2026-12-27T16:30Z",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "hs": "0",
+      "as": "0",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-20T16:30Z",
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "hs": "3",
+      "as": "2",
+      "done": true
+    },
     {
       "date": "2026-12-20T14:00Z",
       "home": "Brighton & Hove Albion",
@@ -154,25 +162,17 @@
       "hs": "2",
       "as": "0",
       "done": true
-    },
-    {
-      "date": "2026-12-13T19:00Z",
-      "home": "Crystal Palace",
-      "away": "Manchester United",
-      "hs": "2",
-      "as": "1",
-      "done": true
     }
   ],
   "table": [
     {
       "team": "Arsenal",
-      "played": "15",
-      "wins": "10",
+      "played": "16",
+      "wins": "11",
       "draws": "4",
       "losses": "1",
-      "gd": "+13",
-      "points": "34"
+      "gd": "+14",
+      "points": "37"
     },
     {
       "team": "Manchester City",
@@ -338,11 +338,11 @@
     },
     {
       "team": "Manchester United",
-      "played": "15",
+      "played": "16",
       "wins": "2",
       "draws": "5",
-      "losses": "8",
-      "gd": "-13",
+      "losses": "9",
+      "gd": "-14",
       "points": "11"
     }
   ]

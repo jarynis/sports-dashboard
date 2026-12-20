@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-20T17:15:21.966147+00:00",
+  "updatedAt": "2026-12-20T17:59:35.972272+00:00",
   "fixtures": [
     {
       "date": "2026-12-20T16:30Z",
       "home": "Arsenal",
       "away": "Manchester United",
-      "hs": "2",
-      "as": "0",
+      "hs": "3",
+      "as": "2",
       "done": false
     },
     {

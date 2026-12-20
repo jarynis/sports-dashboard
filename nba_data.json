@@ -1,21 +1,12 @@
 {
-  "updatedAt": "2026-12-20T03:12:23.848150+00:00",
+  "updatedAt": "2026-12-20T04:15:24.619718+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-20T01:00Z",
-      "home": "Dallas Mavericks",
-      "away": "Chicago Bulls",
-      "hs": "116",
-      "as": "91",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-20T02:00Z",
       "home": "Denver Nuggets",
       "away": "Los Angeles Lakers",
-      "hs": "60",
-      "as": "61",
+      "hs": "96",
+      "as": "96",
       "state": "in",
       "done": false
     },
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-22T00:00Z",
+      "home": "Charlotte Hornets",
+      "away": "Philadelphia 76ers",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-20T01:00Z",
+      "home": "Dallas Mavericks",
+      "away": "Chicago Bulls",
+      "hs": "128",
+      "as": "107",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-20T00:00Z",
       "home": "Atlanta Hawks",
@@ -209,15 +218,6 @@
       "as": "109",
       "state": "post",
       "done": true
-    },
-    {
-      "date": "2026-12-19T00:00Z",
-      "home": "Charlotte Hornets",
-      "away": "Oklahoma City Thunder",
-      "hs": "121",
-      "as": "109",
-      "state": "post",
-      "done": true
     }
   ],
   "table": [
@@ -262,9 +262,9 @@
       "played": "-",
       "wins": "12",
       "draws": "-",
-      "losses": "15",
-      "pct": ".444",
-      "streak": "W2"
+      "losses": "16",
+      "pct": ".429",
+      "streak": "L1"
     },
     {
       "team": "Cleveland Cavaliers",
@@ -278,11 +278,11 @@
     {
       "team": "Dallas Mavericks",
       "played": "-",
-      "wins": "15",
+      "wins": "16",
       "draws": "-",
       "losses": "11",
-      "pct": ".577",
-      "streak": "L1"
+      "pct": ".593",
+      "streak": "W1"
     },
     {
       "team": "Denver Nuggets",

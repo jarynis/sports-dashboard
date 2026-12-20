@@ -1,21 +1,12 @@
 {
-  "updatedAt": "2026-12-20T01:27:24.138674+00:00",
+  "updatedAt": "2026-12-20T02:09:51.221213+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-19T23:00Z",
-      "home": "Charlotte Hornets",
-      "away": "Portland Trail Blazers",
-      "hs": "108",
-      "as": "109",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-20T00:00Z",
       "home": "Atlanta Hawks",
       "away": "Orlando Magic",
-      "hs": "62",
-      "as": "54",
+      "hs": "86",
+      "as": "82",
       "state": "in",
       "done": false
     },
@@ -23,8 +14,8 @@
       "date": "2026-12-20T01:00Z",
       "home": "Dallas Mavericks",
       "away": "Chicago Bulls",
-      "hs": "25",
-      "as": "11",
+      "hs": "60",
+      "as": "45",
       "state": "in",
       "done": false
     },
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-21T01:00Z",
+      "home": "Milwaukee Bucks",
+      "away": "Golden State Warriors",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-19T23:00Z",
+      "home": "Charlotte Hornets",
+      "away": "Portland Trail Blazers",
+      "hs": "108",
+      "as": "119",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-19T01:00Z",
       "home": "Miami Heat",
@@ -209,15 +218,6 @@
       "as": "105",
       "state": "post",
       "done": true
-    },
-    {
-      "date": "2026-12-19T00:00Z",
-      "home": "Toronto Raptors",
-      "away": "Golden State Warriors",
-      "hs": "115",
-      "as": "112",
-      "state": "post",
-      "done": true
     }
   ],
   "table": [
@@ -253,9 +253,9 @@
       "played": "-",
       "wins": "9",
       "draws": "-",
-      "losses": "17",
-      "pct": ".346",
-      "streak": "W4"
+      "losses": "18",
+      "pct": ".333",
+      "streak": "L1"
     },
     {
       "team": "Chicago Bulls",
@@ -440,11 +440,11 @@
     {
       "team": "Portland Trail Blazers",
       "played": "-",
-      "wins": "16",
+      "wins": "17",
       "draws": "-",
       "losses": "11",
-      "pct": ".593",
-      "streak": "W1"
+      "pct": ".607",
+      "streak": "W2"
     },
     {
       "team": "Sacramento Kings",

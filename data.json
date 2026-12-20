@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T14:03:18.029943+00:00",
+  "updatedAt": "2026-12-20T14:59:04.638393+00:00",
   "fixtures": [
     {
       "date": "2026-12-20T14:00Z",
       "home": "Brighton & Hove Albion",
       "away": "Ipswich Town",
-      "hs": "0",
+      "hs": "1",
       "as": "0",
       "done": false
     },
@@ -13,7 +13,7 @@
       "date": "2026-12-20T14:00Z",
       "home": "Nottingham Forest",
       "away": "Everton",
-      "hs": "0",
+      "hs": "1",
       "as": "0",
       "done": false
     },
@@ -22,7 +22,7 @@
       "home": "Sunderland",
       "away": "Crystal Palace",
       "hs": "0",
-      "as": "0",
+      "as": "2",
       "done": false
     },
     {

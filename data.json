@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-21T21:54:13.142183+00:00",
+  "updatedAt": "2026-12-21T22:54:09.942187+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-21T20:00Z",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "hs": "0",
-      "as": "2",
-      "done": false
-    },
     {
       "date": "2026-12-26T12:30Z",
       "home": "Aston Villa",
@@ -80,9 +72,25 @@
       "hs": "0",
       "as": "0",
       "done": false
+    },
+    {
+      "date": "2026-12-27T19:00Z",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "hs": "0",
+      "as": "0",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-21T20:00Z",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "hs": "0",
+      "as": "2",
+      "done": true
+    },
     {
       "date": "2026-12-20T16:30Z",
       "home": "Arsenal",
@@ -154,14 +162,6 @@
       "hs": "1",
       "as": "4",
       "done": true
-    },
-    {
-      "date": "2026-12-14T20:00Z",
-      "home": "Hull City",
-      "away": "Tottenham Hotspur",
-      "hs": "2",
-      "as": "0",
-      "done": true
     }
   ],
   "table": [
@@ -220,6 +220,15 @@
       "points": "25"
     },
     {
+      "team": "Aston Villa",
+      "played": "16",
+      "wins": "6",
+      "draws": "7",
+      "losses": "3",
+      "gd": "+6",
+      "points": "25"
+    },
+    {
       "team": "Newcastle United",
       "played": "16",
       "wins": "7",
@@ -239,11 +248,11 @@
     },
     {
       "team": "Chelsea",
-      "played": "15",
+      "played": "16",
       "wins": "7",
       "draws": "2",
-      "losses": "6",
-      "gd": "+3",
+      "losses": "7",
+      "gd": "+1",
       "points": "23"
     },
     {
@@ -254,15 +263,6 @@
       "losses": "5",
       "gd": "0",
       "points": "23"
-    },
-    {
-      "team": "Aston Villa",
-      "played": "15",
-      "wins": "5",
-      "draws": "7",
-      "losses": "3",
-      "gd": "+4",
-      "points": "22"
     },
     {
       "team": "Tottenham Hotspur",

@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-21T04:32:16.841452+00:00",
+  "updatedAt": "2026-12-21T05:33:05.895911+00:00",
   "fixtures": [
     {
       "date": "2026-12-21T03:00Z",
       "home": "LA Clippers",
       "away": "Indiana Pacers",
-      "hs": "72",
-      "as": "77",
+      "hs": "124",
+      "as": "128",
       "state": "in",
       "done": false
     },

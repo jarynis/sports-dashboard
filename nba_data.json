@@ -1,21 +1,12 @@
 {
-  "updatedAt": "2026-12-20T23:15:03.909421+00:00",
+  "updatedAt": "2026-12-21T00:11:48.005396+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-20T21:00Z",
-      "home": "Memphis Grizzlies",
-      "away": "Phoenix Suns",
-      "hs": "91",
-      "as": "103",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-20T23:00Z",
       "home": "Cleveland Cavaliers",
       "away": "Utah Jazz",
-      "hs": "2",
-      "as": "8",
+      "hs": "65",
+      "as": "62",
       "state": "in",
       "done": false
     },
@@ -23,8 +14,8 @@
       "date": "2026-12-20T23:00Z",
       "home": "Miami Heat",
       "away": "Sacramento Kings",
-      "hs": "5",
-      "as": "4",
+      "hs": "66",
+      "as": "57",
       "state": "in",
       "done": false
     },
@@ -32,18 +23,18 @@
       "date": "2026-12-21T00:00Z",
       "home": "Atlanta Hawks",
       "away": "Oklahoma City Thunder",
-      "hs": "0",
+      "hs": "2",
       "as": "0",
-      "state": "pre",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-21T00:00Z",
       "home": "New Orleans Pelicans",
       "away": "San Antonio Spurs",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "2",
+      "as": "2",
+      "state": "in",
       "done": false
     },
     {
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-22T00:30Z",
+      "home": "Miami Heat",
+      "away": "Chicago Bulls",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-20T21:00Z",
+      "home": "Memphis Grizzlies",
+      "away": "Phoenix Suns",
+      "hs": "96",
+      "as": "105",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-20T20:30Z",
       "home": "Toronto Raptors",
@@ -207,15 +216,6 @@
       "away": "Sacramento Kings",
       "hs": "112",
       "as": "123",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-19T01:00Z",
-      "home": "San Antonio Spurs",
-      "away": "Chicago Bulls",
-      "hs": "107",
-      "as": "111",
       "state": "post",
       "done": true
     }
@@ -352,9 +352,9 @@
       "played": "-",
       "wins": "19",
       "draws": "-",
-      "losses": "10",
-      "pct": ".655",
-      "streak": "L1"
+      "losses": "11",
+      "pct": ".633",
+      "streak": "L2"
     },
     {
       "team": "Miami Heat",
@@ -431,11 +431,11 @@
     {
       "team": "Phoenix Suns",
       "played": "-",
-      "wins": "13",
+      "wins": "14",
       "draws": "-",
       "losses": "14",
-      "pct": ".481",
-      "streak": "W3"
+      "pct": ".500",
+      "streak": "W4"
     },
     {
       "team": "Portland Trail Blazers",

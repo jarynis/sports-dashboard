@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-22T00:05:22.677981+00:00",
+  "updatedAt": "2026-12-22T01:42:31.545353+00:00",
   "fixtures": [
     {
       "date": "2026-12-22T00:00Z",
       "home": "Charlotte Hornets",
       "away": "Philadelphia 76ers",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "80",
+      "as": "69",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-22T00:00Z",
       "home": "Cleveland Cavaliers",
       "away": "New York Knicks",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "70",
+      "as": "58",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-22T00:00Z",
       "home": "Orlando Magic",
       "away": "Sacramento Kings",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "84",
+      "as": "66",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-22T00:30Z",
       "home": "Brooklyn Nets",
       "away": "Portland Trail Blazers",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "61",
+      "as": "47",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-22T00:30Z",
       "home": "Miami Heat",
       "away": "Chicago Bulls",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "65",
+      "as": "53",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-22T01:00Z",
       "home": "Minnesota Timberwolves",
       "away": "Phoenix Suns",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "28",
+      "as": "34",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-22T01:00Z",
       "home": "New Orleans Pelicans",
       "away": "Memphis Grizzlies",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "28",
+      "as": "30",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-22T01:00Z",
       "home": "San Antonio Spurs",
       "away": "Milwaukee Bucks",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "34",
+      "as": "19",
+      "state": "in",
       "done": false
     },
     {

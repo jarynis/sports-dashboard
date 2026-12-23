@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-23T04:25:41.936083+00:00",
+  "updatedAt": "2026-12-23T05:24:16.765577+00:00",
   "fixtures": [
     {
       "date": "2026-12-23T03:30Z",
       "home": "Golden State Warriors",
       "away": "Dallas Mavericks",
-      "hs": "36",
-      "as": "41",
+      "hs": "83",
+      "as": "98",
       "state": "in",
       "done": false
     },

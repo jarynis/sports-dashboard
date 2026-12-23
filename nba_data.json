@@ -1,22 +1,13 @@
 {
-  "updatedAt": "2026-12-23T03:20:33.858218+00:00",
+  "updatedAt": "2026-12-23T04:25:41.936083+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-23T01:00Z",
-      "home": "Oklahoma City Thunder",
-      "away": "Detroit Pistons",
-      "hs": "106",
-      "as": "113",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-23T03:30Z",
       "home": "Golden State Warriors",
       "away": "Dallas Mavericks",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "36",
+      "as": "41",
+      "state": "in",
       "done": false
     },
     {
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-24T01:00Z",
+      "home": "New Orleans Pelicans",
+      "away": "Oklahoma City Thunder",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-23T01:00Z",
+      "home": "Oklahoma City Thunder",
+      "away": "Detroit Pistons",
+      "hs": "117",
+      "as": "127",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-23T00:00Z",
       "home": "Washington Wizards",
@@ -209,15 +218,6 @@
       "as": "103",
       "state": "post",
       "done": true
-    },
-    {
-      "date": "2026-12-21T03:00Z",
-      "home": "LA Clippers",
-      "away": "Indiana Pacers",
-      "hs": "124",
-      "as": "132",
-      "state": "post",
-      "done": true
     }
   ],
   "table": [
@@ -296,11 +296,11 @@
     {
       "team": "Detroit Pistons",
       "played": "-",
-      "wins": "16",
+      "wins": "17",
       "draws": "-",
       "losses": "12",
-      "pct": ".571",
-      "streak": "L1"
+      "pct": ".586",
+      "streak": "W1"
     },
     {
       "team": "Golden State Warriors",
@@ -406,9 +406,9 @@
       "played": "-",
       "wins": "15",
       "draws": "-",
-      "losses": "13",
-      "pct": ".536",
-      "streak": "W1"
+      "losses": "14",
+      "pct": ".517",
+      "streak": "L1"
     },
     {
       "team": "Orlando Magic",

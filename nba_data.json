@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-24T04:26:35.540176+00:00",
+  "updatedAt": "2026-12-24T05:25:22.764899+00:00",
   "fixtures": [
     {
       "date": "2026-12-24T03:00Z",
       "home": "Los Angeles Lakers",
       "away": "Denver Nuggets",
-      "hs": "58",
-      "as": "71",
+      "hs": "99",
+      "as": "128",
       "state": "in",
       "done": false
     },
@@ -14,8 +14,8 @@
       "date": "2026-12-24T03:00Z",
       "home": "Sacramento Kings",
       "away": "Dallas Mavericks",
-      "hs": "59",
-      "as": "62",
+      "hs": "103",
+      "as": "106",
       "state": "in",
       "done": false
     },
@@ -23,8 +23,8 @@
       "date": "2026-12-24T03:30Z",
       "home": "LA Clippers",
       "away": "Golden State Warriors",
-      "hs": "48",
-      "as": "25",
+      "hs": "89",
+      "as": "72",
       "state": "in",
       "done": false
     },

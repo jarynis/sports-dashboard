@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-25T21:10:11.498170+00:00",
+  "updatedAt": "2026-12-25T22:08:30.451411+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-25T19:30Z",
-      "home": "Boston Celtics",
-      "away": "Miami Heat",
-      "hs": "64",
-      "as": "41",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-25T22:00Z",
       "home": "Los Angeles Lakers",
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-27T20:30Z",
+      "home": "Houston Rockets",
+      "away": "Oklahoma City Thunder",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-25T19:30Z",
+      "home": "Boston Celtics",
+      "away": "Miami Heat",
+      "hs": "131",
+      "as": "85",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-25T17:00Z",
       "home": "New York Knicks",
@@ -209,15 +218,6 @@
       "as": "143",
       "state": "post",
       "done": true
-    },
-    {
-      "date": "2026-12-24T00:30Z",
-      "home": "New York Knicks",
-      "away": "Utah Jazz",
-      "hs": "114",
-      "as": "127",
-      "state": "post",
-      "done": true
     }
   ],
   "table": [
@@ -233,11 +233,11 @@
     {
       "team": "Boston Celtics",
       "played": "-",
-      "wins": "22",
+      "wins": "23",
       "draws": "-",
       "losses": "8",
-      "pct": ".733",
-      "streak": "W10"
+      "pct": ".742",
+      "streak": "W11"
     },
     {
       "team": "Brooklyn Nets",
@@ -361,9 +361,9 @@
       "played": "-",
       "wins": "20",
       "draws": "-",
-      "losses": "10",
-      "pct": ".667",
-      "streak": "L1"
+      "losses": "11",
+      "pct": ".645",
+      "streak": "L2"
     },
     {
       "team": "Milwaukee Bucks",

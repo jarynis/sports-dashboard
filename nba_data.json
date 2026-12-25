@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-25T20:09:22.732701+00:00",
+  "updatedAt": "2026-12-25T21:10:11.498170+00:00",
   "fixtures": [
     {
       "date": "2026-12-25T19:30Z",
       "home": "Boston Celtics",
       "away": "Miami Heat",
-      "hs": "27",
-      "as": "18",
+      "hs": "64",
+      "as": "41",
       "state": "in",
       "done": false
     },

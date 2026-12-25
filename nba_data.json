@@ -1,22 +1,13 @@
 {
-  "updatedAt": "2026-12-25T19:20:28.121173+00:00",
+  "updatedAt": "2026-12-25T20:09:22.732701+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-25T17:00Z",
-      "home": "New York Knicks",
-      "away": "San Antonio Spurs",
-      "hs": "70",
-      "as": "77",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-25T19:30Z",
       "home": "Boston Celtics",
       "away": "Miami Heat",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "27",
+      "as": "18",
+      "state": "in",
       "done": false
     },
     {
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-27T03:30Z",
+      "home": "LA Clippers",
+      "away": "Memphis Grizzlies",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-25T17:00Z",
+      "home": "New York Knicks",
+      "away": "San Antonio Spurs",
+      "hs": "91",
+      "as": "93",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-24T03:30Z",
       "home": "LA Clippers",
@@ -207,15 +216,6 @@
       "away": "Utah Jazz",
       "hs": "114",
       "as": "127",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-24T00:30Z",
-      "home": "Philadelphia 76ers",
-      "away": "Houston Rockets",
-      "hs": "97",
-      "as": "124",
       "state": "post",
       "done": true
     }
@@ -397,9 +397,9 @@
       "played": "-",
       "wins": "15",
       "draws": "-",
-      "losses": "15",
-      "pct": ".500",
-      "streak": "L3"
+      "losses": "16",
+      "pct": ".484",
+      "streak": "L4"
     },
     {
       "team": "Oklahoma City Thunder",
@@ -458,11 +458,11 @@
     {
       "team": "San Antonio Spurs",
       "played": "-",
-      "wins": "26",
+      "wins": "27",
       "draws": "-",
       "losses": "6",
-      "pct": ".813",
-      "streak": "W3"
+      "pct": ".818",
+      "streak": "W4"
     },
     {
       "team": "Toronto Raptors",

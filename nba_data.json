@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-25T18:06:27.812071+00:00",
+  "updatedAt": "2026-12-25T19:20:28.121173+00:00",
   "fixtures": [
     {
       "date": "2026-12-25T17:00Z",
       "home": "New York Knicks",
       "away": "San Antonio Spurs",
-      "hs": "33",
-      "as": "45",
+      "hs": "70",
+      "as": "77",
       "state": "in",
       "done": false
     },

@@ -1,38 +1,6 @@
 {
-  "updatedAt": "2026-12-26T16:51:10.829039+00:00",
+  "updatedAt": "2026-12-26T17:45:50.319428+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-26T15:00Z",
-      "home": "Everton",
-      "away": "Sunderland",
-      "hs": "0",
-      "as": "2",
-      "done": false
-    },
-    {
-      "date": "2026-12-26T15:00Z",
-      "home": "Fulham",
-      "away": "Brighton & Hove Albion",
-      "hs": "0",
-      "as": "4",
-      "done": false
-    },
-    {
-      "date": "2026-12-26T15:00Z",
-      "home": "Ipswich Town",
-      "away": "Brentford",
-      "hs": "0",
-      "as": "0",
-      "done": false
-    },
-    {
-      "date": "2026-12-26T15:00Z",
-      "home": "Tottenham Hotspur",
-      "away": "AFC Bournemouth",
-      "hs": "1",
-      "as": "0",
-      "done": false
-    },
     {
       "date": "2026-12-26T17:30Z",
       "home": "Hull City",
@@ -80,9 +48,73 @@
       "hs": "0",
       "as": "0",
       "done": false
+    },
+    {
+      "date": "2026-12-29T19:30Z",
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion",
+      "hs": "0",
+      "as": "0",
+      "done": false
+    },
+    {
+      "date": "2026-12-29T20:15Z",
+      "home": "Everton",
+      "away": "Manchester City",
+      "hs": "0",
+      "as": "0",
+      "done": false
+    },
+    {
+      "date": "2026-12-30T19:30Z",
+      "home": "Coventry City",
+      "away": "Brentford",
+      "hs": "0",
+      "as": "0",
+      "done": false
+    },
+    {
+      "date": "2026-12-30T19:30Z",
+      "home": "Crystal Palace",
+      "away": "AFC Bournemouth",
+      "hs": "0",
+      "as": "0",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-26T15:00Z",
+      "home": "Everton",
+      "away": "Sunderland",
+      "hs": "0",
+      "as": "2",
+      "done": true
+    },
+    {
+      "date": "2026-12-26T15:00Z",
+      "home": "Fulham",
+      "away": "Brighton & Hove Albion",
+      "hs": "0",
+      "as": "4",
+      "done": true
+    },
+    {
+      "date": "2026-12-26T15:00Z",
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "hs": "0",
+      "as": "0",
+      "done": true
+    },
+    {
+      "date": "2026-12-26T15:00Z",
+      "home": "Tottenham Hotspur",
+      "away": "AFC Bournemouth",
+      "hs": "1",
+      "as": "0",
+      "done": true
+    },
     {
       "date": "2026-12-26T12:30Z",
       "home": "Aston Villa",
@@ -130,38 +162,6 @@
       "hs": "2",
       "as": "2",
       "done": true
-    },
-    {
-      "date": "2026-12-19T17:30Z",
-      "home": "Liverpool",
-      "away": "Tottenham Hotspur",
-      "hs": "2",
-      "as": "1",
-      "done": true
-    },
-    {
-      "date": "2026-12-19T15:00Z",
-      "home": "AFC Bournemouth",
-      "away": "Coventry City",
-      "hs": "1",
-      "as": "1",
-      "done": true
-    },
-    {
-      "date": "2026-12-19T15:00Z",
-      "home": "Leeds United",
-      "away": "Fulham",
-      "hs": "3",
-      "as": "0",
-      "done": true
-    },
-    {
-      "date": "2026-12-19T15:00Z",
-      "home": "Manchester City",
-      "away": "Hull City",
-      "hs": "2",
-      "as": "1",
-      "done": true
     }
   ],
   "table": [
@@ -175,6 +175,15 @@
       "points": "37"
     },
     {
+      "team": "Brighton & Hove Albion",
+      "played": "17",
+      "wins": "10",
+      "draws": "3",
+      "losses": "4",
+      "gd": "+25",
+      "points": "33"
+    },
+    {
       "team": "Manchester City",
       "played": "16",
       "wins": "9",
@@ -182,15 +191,6 @@
       "losses": "3",
       "gd": "+11",
       "points": "31"
-    },
-    {
-      "team": "Brighton & Hove Albion",
-      "played": "16",
-      "wins": "9",
-      "draws": "3",
-      "losses": "4",
-      "gd": "+21",
-      "points": "30"
     },
     {
       "team": "Liverpool",
@@ -221,12 +221,12 @@
     },
     {
       "team": "Brentford",
-      "played": "16",
+      "played": "17",
       "wins": "6",
-      "draws": "7",
+      "draws": "8",
       "losses": "3",
       "gd": "+12",
-      "points": "25"
+      "points": "26"
     },
     {
       "team": "Newcastle United",
@@ -256,22 +256,22 @@
       "points": "23"
     },
     {
-      "team": "AFC Bournemouth",
-      "played": "16",
+      "team": "Tottenham Hotspur",
+      "played": "17",
       "wins": "6",
       "draws": "5",
-      "losses": "5",
-      "gd": "0",
+      "losses": "6",
+      "gd": "+1",
       "points": "23"
     },
     {
-      "team": "Tottenham Hotspur",
-      "played": "16",
-      "wins": "5",
+      "team": "AFC Bournemouth",
+      "played": "17",
+      "wins": "6",
       "draws": "5",
       "losses": "6",
-      "gd": "0",
-      "points": "20"
+      "gd": "-1",
+      "points": "23"
     },
     {
       "team": "Nottingham Forest",
@@ -284,12 +284,21 @@
     },
     {
       "team": "Everton",
-      "played": "16",
+      "played": "17",
       "wins": "4",
       "draws": "6",
-      "losses": "6",
-      "gd": "-5",
+      "losses": "7",
+      "gd": "-7",
       "points": "18"
+    },
+    {
+      "team": "Sunderland",
+      "played": "17",
+      "wins": "4",
+      "draws": "5",
+      "losses": "8",
+      "gd": "-9",
+      "points": "17"
     },
     {
       "team": "Coventry City",
@@ -301,21 +310,21 @@
       "points": "16"
     },
     {
-      "team": "Sunderland",
-      "played": "16",
-      "wins": "3",
-      "draws": "5",
-      "losses": "8",
-      "gd": "-11",
-      "points": "14"
-    },
-    {
       "team": "Fulham",
-      "played": "16",
+      "played": "17",
       "wins": "2",
       "draws": "7",
-      "losses": "7",
-      "gd": "-8",
+      "losses": "8",
+      "gd": "-12",
+      "points": "13"
+    },
+    {
+      "team": "Ipswich Town",
+      "played": "17",
+      "wins": "3",
+      "draws": "4",
+      "losses": "10",
+      "gd": "-17",
       "points": "13"
     },
     {
@@ -325,15 +334,6 @@
       "draws": "3",
       "losses": "10",
       "gd": "-16",
-      "points": "12"
-    },
-    {
-      "team": "Ipswich Town",
-      "played": "16",
-      "wins": "3",
-      "draws": "3",
-      "losses": "10",
-      "gd": "-17",
       "points": "12"
     },
     {

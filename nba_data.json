@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-26T02:20:40.413282+00:00",
+  "updatedAt": "2026-12-26T03:16:46.820010+00:00",
   "fixtures": [
     {
       "date": "2026-12-26T01:00Z",
       "home": "Minnesota Timberwolves",
       "away": "Oklahoma City Thunder",
-      "hs": "56",
-      "as": "52",
+      "hs": "92",
+      "as": "103",
       "state": "in",
       "done": false
     },

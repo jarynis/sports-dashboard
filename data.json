@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-26T18:58:55.576488+00:00",
+  "updatedAt": "2026-12-26T19:48:25.557868+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-26T17:30Z",
-      "home": "Hull City",
-      "away": "Liverpool",
-      "hs": "1",
-      "as": "1",
-      "done": false
-    },
     {
       "date": "2026-12-26T20:00Z",
       "home": "Newcastle United",
@@ -80,9 +72,25 @@
       "hs": "0",
       "as": "0",
       "done": false
+    },
+    {
+      "date": "2026-12-30T19:30Z",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "hs": "0",
+      "as": "0",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-26T17:30Z",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "hs": "1",
+      "as": "1",
+      "done": true
+    },
     {
       "date": "2026-12-26T15:00Z",
       "home": "Everton",
@@ -154,14 +162,6 @@
       "hs": "2",
       "as": "1",
       "done": true
-    },
-    {
-      "date": "2026-12-20T14:00Z",
-      "home": "Sunderland",
-      "away": "Crystal Palace",
-      "hs": "2",
-      "as": "2",
-      "done": true
     }
   ],
   "table": [
@@ -194,12 +194,12 @@
     },
     {
       "team": "Liverpool",
-      "played": "16",
+      "played": "17",
       "wins": "8",
-      "draws": "5",
+      "draws": "6",
       "losses": "3",
       "gd": "+7",
-      "points": "29"
+      "points": "30"
     },
     {
       "team": "Aston Villa",
@@ -229,6 +229,15 @@
       "points": "26"
     },
     {
+      "team": "Hull City",
+      "played": "17",
+      "wins": "6",
+      "draws": "7",
+      "losses": "4",
+      "gd": "+6",
+      "points": "25"
+    },
+    {
       "team": "Newcastle United",
       "played": "16",
       "wins": "7",
@@ -236,15 +245,6 @@
       "losses": "5",
       "gd": "+4",
       "points": "25"
-    },
-    {
-      "team": "Hull City",
-      "played": "16",
-      "wins": "6",
-      "draws": "6",
-      "losses": "4",
-      "gd": "+6",
-      "points": "24"
     },
     {
       "team": "Chelsea",

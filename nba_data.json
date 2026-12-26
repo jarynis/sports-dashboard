@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-26T04:19:49.536039+00:00",
+  "updatedAt": "2026-12-26T05:15:46.214306+00:00",
   "fixtures": [
     {
       "date": "2026-12-26T03:30Z",
       "home": "Golden State Warriors",
       "away": "Denver Nuggets",
-      "hs": "35",
-      "as": "31",
+      "hs": "66",
+      "as": "72",
       "state": "in",
       "done": false
     },

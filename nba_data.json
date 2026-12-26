@@ -1,22 +1,13 @@
 {
-  "updatedAt": "2026-12-26T00:01:58.426948+00:00",
+  "updatedAt": "2026-12-26T01:36:20.049235+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-25T22:00Z",
-      "home": "Los Angeles Lakers",
-      "away": "Philadelphia 76ers",
-      "hs": "79",
-      "as": "84",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-26T01:00Z",
       "home": "Minnesota Timberwolves",
       "away": "Oklahoma City Thunder",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "31",
+      "as": "26",
+      "state": "in",
       "done": false
     },
     {
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-27T23:00Z",
+      "home": "Cleveland Cavaliers",
+      "away": "Washington Wizards",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-25T22:00Z",
+      "home": "Los Angeles Lakers",
+      "away": "Philadelphia 76ers",
+      "hs": "104",
+      "as": "126",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-25T19:30Z",
       "home": "Boston Celtics",
@@ -207,15 +216,6 @@
       "away": "San Antonio Spurs",
       "hs": "90",
       "as": "94",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-24T00:30Z",
-      "home": "Miami Heat",
-      "away": "Chicago Bulls",
-      "hs": "110",
-      "as": "143",
       "state": "post",
       "done": true
     }
@@ -343,9 +343,9 @@
       "played": "-",
       "wins": "23",
       "draws": "-",
-      "losses": "7",
-      "pct": ".767",
-      "streak": "L1"
+      "losses": "8",
+      "pct": ".742",
+      "streak": "L2"
     },
     {
       "team": "Memphis Grizzlies",
@@ -422,11 +422,11 @@
     {
       "team": "Philadelphia 76ers",
       "played": "-",
-      "wins": "19",
+      "wins": "20",
       "draws": "-",
       "losses": "11",
-      "pct": ".633",
-      "streak": "L2"
+      "pct": ".645",
+      "streak": "W1"
     },
     {
       "team": "Phoenix Suns",

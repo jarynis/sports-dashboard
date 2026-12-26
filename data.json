@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-26T19:48:25.557868+00:00",
+  "updatedAt": "2026-12-26T20:50:41.596412+00:00",
   "fixtures": [
     {
       "date": "2026-12-26T20:00Z",
       "home": "Newcastle United",
       "away": "Manchester City",
-      "hs": "0",
-      "as": "0",
+      "hs": "1",
+      "as": "2",
       "done": false
     },
     {

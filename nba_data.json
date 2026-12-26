@@ -1,22 +1,13 @@
 {
-  "updatedAt": "2026-12-26T20:01:57.121347+00:00",
+  "updatedAt": "2026-12-26T21:04:31.712390+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-26T18:00Z",
-      "home": "Washington Wizards",
-      "away": "Portland Trail Blazers",
-      "hs": "97",
-      "as": "86",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-26T20:30Z",
       "home": "Atlanta Hawks",
       "away": "Charlotte Hornets",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "37",
+      "as": "34",
+      "state": "in",
       "done": false
     },
     {
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-27T23:00Z",
+      "home": "Orlando Magic",
+      "away": "Milwaukee Bucks",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-26T18:00Z",
+      "home": "Washington Wizards",
+      "away": "Portland Trail Blazers",
+      "hs": "123",
+      "as": "113",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-26T03:30Z",
       "home": "Golden State Warriors",
@@ -207,15 +216,6 @@
       "away": "Minnesota Timberwolves",
       "hs": "96",
       "as": "104",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-24T01:00Z",
-      "home": "New Orleans Pelicans",
-      "away": "Oklahoma City Thunder",
-      "hs": "98",
-      "as": "108",
       "state": "post",
       "done": true
     }
@@ -442,9 +442,9 @@
       "played": "-",
       "wins": "17",
       "draws": "-",
-      "losses": "13",
-      "pct": ".567",
-      "streak": "L2"
+      "losses": "14",
+      "pct": ".548",
+      "streak": "L3"
     },
     {
       "team": "Sacramento Kings",
@@ -485,11 +485,11 @@
     {
       "team": "Washington Wizards",
       "played": "-",
-      "wins": "11",
+      "wins": "12",
       "draws": "-",
       "losses": "20",
-      "pct": ".355",
-      "streak": "L1"
+      "pct": ".375",
+      "streak": "W1"
     }
   ]
 }

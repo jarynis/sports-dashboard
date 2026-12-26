@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-26T13:54:33.849236+00:00",
+  "updatedAt": "2026-12-26T14:49:43.133632+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-26T12:30Z",
-      "home": "Aston Villa",
-      "away": "Leeds United",
-      "hs": "2",
-      "as": "0",
-      "done": false
-    },
     {
       "date": "2026-12-26T15:00Z",
       "home": "Everton",
@@ -80,9 +72,25 @@
       "hs": "0",
       "as": "0",
       "done": false
+    },
+    {
+      "date": "2026-12-29T19:30Z",
+      "home": "Hull City",
+      "away": "Leeds United",
+      "hs": "0",
+      "as": "0",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-26T12:30Z",
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "hs": "2",
+      "as": "0",
+      "done": true
+    },
     {
       "date": "2026-12-21T20:00Z",
       "home": "Chelsea",
@@ -154,14 +162,6 @@
       "hs": "2",
       "as": "1",
       "done": true
-    },
-    {
-      "date": "2026-12-19T12:30Z",
-      "home": "Brentford",
-      "away": "Newcastle United",
-      "hs": "1",
-      "as": "4",
-      "done": true
     }
   ],
   "table": [
@@ -202,12 +202,21 @@
       "points": "29"
     },
     {
+      "team": "Aston Villa",
+      "played": "17",
+      "wins": "7",
+      "draws": "7",
+      "losses": "3",
+      "gd": "+8",
+      "points": "28"
+    },
+    {
       "team": "Leeds United",
-      "played": "16",
+      "played": "17",
       "wins": "7",
       "draws": "6",
-      "losses": "3",
-      "gd": "+10",
+      "losses": "4",
+      "gd": "+8",
       "points": "27"
     },
     {
@@ -217,15 +226,6 @@
       "draws": "7",
       "losses": "3",
       "gd": "+12",
-      "points": "25"
-    },
-    {
-      "team": "Aston Villa",
-      "played": "16",
-      "wins": "6",
-      "draws": "7",
-      "losses": "3",
-      "gd": "+6",
       "points": "25"
     },
     {

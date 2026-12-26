@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-26T23:01:49.834216+00:00",
+  "updatedAt": "2026-12-26T23:59:26.899199+00:00",
   "fixtures": [
     {
       "date": "2026-12-26T22:00Z",
       "home": "Utah Jazz",
       "away": "Indiana Pacers",
-      "hs": "42",
-      "as": "52",
+      "hs": "86",
+      "as": "101",
       "state": "in",
       "done": false
     },
@@ -14,9 +14,9 @@
       "date": "2026-12-26T23:00Z",
       "home": "Brooklyn Nets",
       "away": "New Orleans Pelicans",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "47",
+      "as": "47",
+      "state": "in",
       "done": false
     },
     {

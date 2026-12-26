@@ -1,22 +1,13 @@
 {
-  "updatedAt": "2026-12-26T03:16:46.820010+00:00",
+  "updatedAt": "2026-12-26T04:19:49.536039+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-26T01:00Z",
-      "home": "Minnesota Timberwolves",
-      "away": "Oklahoma City Thunder",
-      "hs": "92",
-      "as": "103",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-26T03:30Z",
       "home": "Golden State Warriors",
       "away": "Denver Nuggets",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "35",
+      "as": "31",
+      "state": "in",
       "done": false
     },
     {
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-27T23:00Z",
+      "home": "Miami Heat",
+      "away": "Charlotte Hornets",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-26T01:00Z",
+      "home": "Minnesota Timberwolves",
+      "away": "Oklahoma City Thunder",
+      "hs": "107",
+      "as": "114",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-25T22:00Z",
       "home": "Los Angeles Lakers",
@@ -207,15 +216,6 @@
       "away": "Portland Trail Blazers",
       "hs": "107",
       "as": "104",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-24T00:30Z",
-      "home": "Brooklyn Nets",
-      "away": "San Antonio Spurs",
-      "hs": "90",
-      "as": "94",
       "state": "post",
       "done": true
     }
@@ -379,9 +379,9 @@
       "played": "-",
       "wins": "21",
       "draws": "-",
-      "losses": "10",
-      "pct": ".677",
-      "streak": "W1"
+      "losses": "11",
+      "pct": ".656",
+      "streak": "L1"
     },
     {
       "team": "New Orleans Pelicans",
@@ -404,11 +404,11 @@
     {
       "team": "Oklahoma City Thunder",
       "played": "-",
-      "wins": "16",
+      "wins": "17",
       "draws": "-",
       "losses": "14",
-      "pct": ".533",
-      "streak": "W1"
+      "pct": ".548",
+      "streak": "W2"
     },
     {
       "team": "Orlando Magic",

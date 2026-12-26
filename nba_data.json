@@ -1,22 +1,13 @@
 {
-  "updatedAt": "2026-12-26T22:04:35.642131+00:00",
+  "updatedAt": "2026-12-26T23:01:49.834216+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-26T20:30Z",
-      "home": "Atlanta Hawks",
-      "away": "Charlotte Hornets",
-      "hs": "80",
-      "as": "78",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-26T22:00Z",
       "home": "Utah Jazz",
       "away": "Indiana Pacers",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "42",
+      "as": "52",
+      "state": "in",
       "done": false
     },
     {
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-27T23:00Z",
+      "home": "Sacramento Kings",
+      "away": "Utah Jazz",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-26T20:30Z",
+      "home": "Atlanta Hawks",
+      "away": "Charlotte Hornets",
+      "hs": "107",
+      "as": "111",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-26T18:00Z",
       "home": "Washington Wizards",
@@ -209,15 +218,6 @@
       "as": "104",
       "state": "post",
       "done": true
-    },
-    {
-      "date": "2026-12-24T01:00Z",
-      "home": "Milwaukee Bucks",
-      "away": "Minnesota Timberwolves",
-      "hs": "96",
-      "as": "104",
-      "state": "post",
-      "done": true
     }
   ],
   "table": [
@@ -226,9 +226,9 @@
       "played": "-",
       "wins": "18",
       "draws": "-",
-      "losses": "11",
-      "pct": ".621",
-      "streak": "W1"
+      "losses": "12",
+      "pct": ".600",
+      "streak": "L1"
     },
     {
       "team": "Boston Celtics",
@@ -251,11 +251,11 @@
     {
       "team": "Charlotte Hornets",
       "played": "-",
-      "wins": "11",
+      "wins": "12",
       "draws": "-",
       "losses": "18",
-      "pct": ".379",
-      "streak": "W2"
+      "pct": ".400",
+      "streak": "W3"
     },
     {
       "team": "Chicago Bulls",

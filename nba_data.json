@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-26T21:04:31.712390+00:00",
+  "updatedAt": "2026-12-26T22:04:35.642131+00:00",
   "fixtures": [
     {
       "date": "2026-12-26T20:30Z",
       "home": "Atlanta Hawks",
       "away": "Charlotte Hornets",
-      "hs": "37",
-      "as": "34",
+      "hs": "80",
+      "as": "78",
       "state": "in",
       "done": false
     },

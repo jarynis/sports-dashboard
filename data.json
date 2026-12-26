@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-26T21:48:31.947398+00:00",
+  "updatedAt": "2026-12-26T22:47:39.456651+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-26T20:00Z",
-      "home": "Newcastle United",
-      "away": "Manchester City",
-      "hs": "1",
-      "as": "2",
-      "done": false
-    },
     {
       "date": "2026-12-27T14:00Z",
       "home": "Coventry City",
@@ -80,9 +72,25 @@
       "hs": "0",
       "as": "0",
       "done": false
+    },
+    {
+      "date": "2026-12-30T19:30Z",
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "hs": "0",
+      "as": "0",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-26T20:00Z",
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "hs": "1",
+      "as": "2",
+      "done": true
+    },
     {
       "date": "2026-12-26T17:30Z",
       "home": "Hull City",
@@ -154,14 +162,6 @@
       "hs": "4",
       "as": "0",
       "done": true
-    },
-    {
-      "date": "2026-12-20T14:00Z",
-      "home": "Nottingham Forest",
-      "away": "Everton",
-      "hs": "2",
-      "as": "1",
-      "done": true
     }
   ],
   "table": [
@@ -175,6 +175,15 @@
       "points": "37"
     },
     {
+      "team": "Manchester City",
+      "played": "17",
+      "wins": "10",
+      "draws": "4",
+      "losses": "3",
+      "gd": "+12",
+      "points": "34"
+    },
+    {
       "team": "Brighton & Hove Albion",
       "played": "17",
       "wins": "10",
@@ -182,15 +191,6 @@
       "losses": "4",
       "gd": "+25",
       "points": "33"
-    },
-    {
-      "team": "Manchester City",
-      "played": "16",
-      "wins": "9",
-      "draws": "4",
-      "losses": "3",
-      "gd": "+11",
-      "points": "31"
     },
     {
       "team": "Liverpool",
@@ -239,11 +239,11 @@
     },
     {
       "team": "Newcastle United",
-      "played": "16",
+      "played": "17",
       "wins": "7",
       "draws": "4",
-      "losses": "5",
-      "gd": "+4",
+      "losses": "6",
+      "gd": "+3",
       "points": "25"
     },
     {

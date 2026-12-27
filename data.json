@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-27T19:50:07.074400+00:00",
+  "updatedAt": "2026-12-27T20:50:24.973853+00:00",
   "fixtures": [
     {
       "date": "2026-12-27T19:00Z",
       "home": "Crystal Palace",
       "away": "Arsenal",
-      "hs": "0",
-      "as": "0",
+      "hs": "1",
+      "as": "1",
       "done": false
     },
     {

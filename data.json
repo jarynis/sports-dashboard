@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-27T20:50:24.973853+00:00",
+  "updatedAt": "2026-12-27T21:48:23.389036+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-27T19:00Z",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "hs": "1",
-      "as": "1",
-      "done": false
-    },
     {
       "date": "2026-12-29T19:30Z",
       "home": "Hull City",
@@ -80,9 +72,25 @@
       "hs": "0",
       "as": "0",
       "done": false
+    },
+    {
+      "date": "2026-12-30T20:15Z",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "hs": "0",
+      "as": "0",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-27T19:00Z",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "hs": "1",
+      "as": "1",
+      "done": true
+    },
     {
       "date": "2026-12-27T16:30Z",
       "home": "Manchester United",
@@ -154,25 +162,17 @@
       "hs": "2",
       "as": "0",
       "done": true
-    },
-    {
-      "date": "2026-12-21T20:00Z",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "hs": "0",
-      "as": "2",
-      "done": true
     }
   ],
   "table": [
     {
       "team": "Arsenal",
-      "played": "16",
+      "played": "17",
       "wins": "11",
-      "draws": "4",
+      "draws": "5",
       "losses": "1",
       "gd": "+14",
-      "points": "37"
+      "points": "38"
     },
     {
       "team": "Manchester City",
@@ -328,6 +328,15 @@
       "points": "13"
     },
     {
+      "team": "Crystal Palace",
+      "played": "17",
+      "wins": "3",
+      "draws": "4",
+      "losses": "10",
+      "gd": "-16",
+      "points": "13"
+    },
+    {
       "team": "Ipswich Town",
       "played": "17",
       "wins": "3",
@@ -335,15 +344,6 @@
       "losses": "10",
       "gd": "-17",
       "points": "13"
-    },
-    {
-      "team": "Crystal Palace",
-      "played": "16",
-      "wins": "3",
-      "draws": "3",
-      "losses": "10",
-      "gd": "-16",
-      "points": "12"
     }
   ]
 }

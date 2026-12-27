@@ -1,21 +1,12 @@
 {
-  "updatedAt": "2026-12-27T02:20:54.792842+00:00",
+  "updatedAt": "2026-12-27T03:21:13.896733+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-27T00:00Z",
-      "home": "Orlando Magic",
-      "away": "Toronto Raptors",
-      "hs": "86",
-      "as": "80",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-27T01:00Z",
       "home": "Chicago Bulls",
       "away": "Detroit Pistons",
-      "hs": "58",
-      "as": "63",
+      "hs": "99",
+      "as": "100",
       "state": "in",
       "done": false
     },
@@ -23,8 +14,8 @@
       "date": "2026-12-27T01:00Z",
       "home": "Dallas Mavericks",
       "away": "Phoenix Suns",
-      "hs": "52",
-      "as": "55",
+      "hs": "105",
+      "as": "107",
       "state": "in",
       "done": false
     },
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-28T01:00Z",
+      "home": "Denver Nuggets",
+      "away": "Indiana Pacers",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-27T00:00Z",
+      "home": "Orlando Magic",
+      "away": "Toronto Raptors",
+      "hs": "94",
+      "as": "84",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-26T23:00Z",
       "home": "Brooklyn Nets",
@@ -207,15 +216,6 @@
       "away": "Denver Nuggets",
       "hs": "110",
       "as": "132",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-24T03:00Z",
-      "home": "Sacramento Kings",
-      "away": "Dallas Mavericks",
-      "hs": "111",
-      "as": "117",
       "state": "post",
       "done": true
     }
@@ -413,11 +413,11 @@
     {
       "team": "Orlando Magic",
       "played": "-",
-      "wins": "15",
+      "wins": "16",
       "draws": "-",
       "losses": "14",
-      "pct": ".517",
-      "streak": "L1"
+      "pct": ".533",
+      "streak": "W1"
     },
     {
       "team": "Philadelphia 76ers",
@@ -469,9 +469,9 @@
       "played": "-",
       "wins": "12",
       "draws": "-",
-      "losses": "18",
-      "pct": ".400",
-      "streak": "L2"
+      "losses": "19",
+      "pct": ".387",
+      "streak": "L3"
     },
     {
       "team": "Utah Jazz",

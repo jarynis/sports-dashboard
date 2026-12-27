@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-27T01:36:24.354029+00:00",
+  "updatedAt": "2026-12-27T02:20:54.792842+00:00",
   "fixtures": [
     {
       "date": "2026-12-27T00:00Z",
       "home": "Orlando Magic",
       "away": "Toronto Raptors",
-      "hs": "52",
-      "as": "55",
+      "hs": "86",
+      "as": "80",
       "state": "in",
       "done": false
     },
@@ -14,8 +14,8 @@
       "date": "2026-12-27T01:00Z",
       "home": "Chicago Bulls",
       "away": "Detroit Pistons",
-      "hs": "25",
-      "as": "32",
+      "hs": "58",
+      "as": "63",
       "state": "in",
       "done": false
     },
@@ -23,8 +23,8 @@
       "date": "2026-12-27T01:00Z",
       "home": "Dallas Mavericks",
       "away": "Phoenix Suns",
-      "hs": "24",
-      "as": "24",
+      "hs": "52",
+      "as": "55",
       "state": "in",
       "done": false
     },
@@ -242,11 +242,11 @@
     {
       "team": "Brooklyn Nets",
       "played": "-",
-      "wins": "11",
+      "wins": "12",
       "draws": "-",
       "losses": "19",
-      "pct": ".367",
-      "streak": "L1"
+      "pct": ".387",
+      "streak": "W1"
     },
     {
       "team": "Charlotte Hornets",
@@ -388,9 +388,9 @@
       "played": "-",
       "wins": "8",
       "draws": "-",
-      "losses": "24",
-      "pct": ".250",
-      "streak": "L6"
+      "losses": "25",
+      "pct": ".242",
+      "streak": "L7"
     },
     {
       "team": "New York Knicks",

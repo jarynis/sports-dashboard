@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-27T16:51:51.206295+00:00",
+  "updatedAt": "2026-12-27T17:45:42.953142+00:00",
   "fixtures": [
     {
       "date": "2026-12-27T16:30Z",
       "home": "Manchester United",
       "away": "Nottingham Forest",
-      "hs": "0",
+      "hs": "2",
       "as": "0",
       "done": false
     },

@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-27T17:45:42.953142+00:00",
+  "updatedAt": "2026-12-27T18:58:44.495335+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-27T16:30Z",
-      "home": "Manchester United",
-      "away": "Nottingham Forest",
-      "hs": "2",
-      "as": "0",
-      "done": false
-    },
     {
       "date": "2026-12-27T19:00Z",
       "home": "Crystal Palace",
@@ -80,9 +72,25 @@
       "hs": "0",
       "as": "0",
       "done": false
+    },
+    {
+      "date": "2026-12-30T20:15Z",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "hs": "0",
+      "as": "0",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-27T16:30Z",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "hs": "2",
+      "as": "0",
+      "done": true
+    },
     {
       "date": "2026-12-27T14:00Z",
       "home": "Coventry City",
@@ -152,14 +160,6 @@
       "home": "Chelsea",
       "away": "Aston Villa",
       "hs": "0",
-      "as": "2",
-      "done": true
-    },
-    {
-      "date": "2026-12-20T16:30Z",
-      "home": "Arsenal",
-      "away": "Manchester United",
-      "hs": "3",
       "as": "2",
       "done": true
     }
@@ -275,11 +275,11 @@
     },
     {
       "team": "Nottingham Forest",
-      "played": "16",
+      "played": "17",
       "wins": "4",
       "draws": "6",
-      "losses": "6",
-      "gd": "-4",
+      "losses": "7",
+      "gd": "-6",
       "points": "18"
     },
     {
@@ -310,6 +310,15 @@
       "points": "16"
     },
     {
+      "team": "Manchester United",
+      "played": "17",
+      "wins": "3",
+      "draws": "5",
+      "losses": "9",
+      "gd": "-12",
+      "points": "14"
+    },
+    {
       "team": "Fulham",
       "played": "17",
       "wins": "2",
@@ -335,15 +344,6 @@
       "losses": "10",
       "gd": "-16",
       "points": "12"
-    },
-    {
-      "team": "Manchester United",
-      "played": "16",
-      "wins": "2",
-      "draws": "5",
-      "losses": "9",
-      "gd": "-14",
-      "points": "11"
     }
   ]
 }

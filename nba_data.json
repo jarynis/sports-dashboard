@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-27T22:04:56.009701+00:00",
+  "updatedAt": "2026-12-27T23:04:47.165666+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-27T20:30Z",
-      "home": "Houston Rockets",
-      "away": "Oklahoma City Thunder",
-      "hs": "69",
-      "as": "65",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-27T23:00Z",
       "home": "Cleveland Cavaliers",
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-29T00:30Z",
+      "home": "Toronto Raptors",
+      "away": "New Orleans Pelicans",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-27T20:30Z",
+      "home": "Houston Rockets",
+      "away": "Oklahoma City Thunder",
+      "hs": "102",
+      "as": "119",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-27T03:30Z",
       "home": "LA Clippers",
@@ -207,15 +216,6 @@
       "away": "Philadelphia 76ers",
       "hs": "104",
       "as": "126",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-25T19:30Z",
-      "home": "Boston Celtics",
-      "away": "Miami Heat",
-      "hs": "131",
-      "as": "85",
       "state": "post",
       "done": true
     }
@@ -316,9 +316,9 @@
       "played": "-",
       "wins": "22",
       "draws": "-",
-      "losses": "8",
-      "pct": ".733",
-      "streak": "W1"
+      "losses": "9",
+      "pct": ".710",
+      "streak": "L1"
     },
     {
       "team": "Indiana Pacers",
@@ -404,11 +404,11 @@
     {
       "team": "Oklahoma City Thunder",
       "played": "-",
-      "wins": "17",
+      "wins": "18",
       "draws": "-",
       "losses": "14",
-      "pct": ".548",
-      "streak": "W2"
+      "pct": ".563",
+      "streak": "W3"
     },
     {
       "team": "Orlando Magic",

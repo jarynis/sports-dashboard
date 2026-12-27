@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-27T21:05:54.725461+00:00",
+  "updatedAt": "2026-12-27T22:04:56.009701+00:00",
   "fixtures": [
     {
       "date": "2026-12-27T20:30Z",
       "home": "Houston Rockets",
       "away": "Oklahoma City Thunder",
-      "hs": "25",
-      "as": "31",
+      "hs": "69",
+      "as": "65",
       "state": "in",
       "done": false
     },

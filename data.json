@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-27T13:56:58.558145+00:00",
+  "updatedAt": "2026-12-27T14:50:03.618546+00:00",
   "fixtures": [
     {
       "date": "2026-12-27T14:00Z",
       "home": "Coventry City",
       "away": "Chelsea",
       "hs": "0",
-      "as": "0",
+      "as": "1",
       "done": false
     },
     {

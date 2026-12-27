@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-27T04:25:13.632327+00:00",
+  "updatedAt": "2026-12-27T05:20:37.799685+00:00",
   "fixtures": [
     {
       "date": "2026-12-27T03:30Z",
       "home": "LA Clippers",
       "away": "Memphis Grizzlies",
-      "hs": "31",
-      "as": "49",
+      "hs": "72",
+      "as": "89",
       "state": "in",
       "done": false
     },

@@ -1,49 +1,49 @@
 {
-  "updatedAt": "2026-12-27T23:04:47.165666+00:00",
+  "updatedAt": "2026-12-28T00:02:08.915438+00:00",
   "fixtures": [
     {
       "date": "2026-12-27T23:00Z",
       "home": "Cleveland Cavaliers",
       "away": "Washington Wizards",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "46",
+      "as": "46",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-27T23:00Z",
       "home": "Miami Heat",
       "away": "Charlotte Hornets",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "66",
+      "as": "55",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-27T23:00Z",
       "home": "New York Knicks",
       "away": "Brooklyn Nets",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "45",
+      "as": "50",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-27T23:00Z",
       "home": "Orlando Magic",
       "away": "Milwaukee Bucks",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "50",
+      "as": "38",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-27T23:00Z",
       "home": "Sacramento Kings",
       "away": "Utah Jazz",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "53",
+      "as": "70",
+      "state": "in",
       "done": false
     },
     {

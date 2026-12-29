@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-29T21:54:52.693621+00:00",
+  "updatedAt": "2026-12-29T22:51:03.295329+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-29T20:15Z",
-      "home": "Everton",
-      "away": "Manchester City",
-      "hs": "0",
-      "as": "0",
-      "done": false
-    },
     {
       "date": "2026-12-30T19:30Z",
       "home": "Coventry City",
@@ -80,9 +72,25 @@
       "hs": "0",
       "as": "0",
       "done": false
+    },
+    {
+      "date": "2027-01-02T15:00Z",
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "hs": "0",
+      "as": "0",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-29T20:15Z",
+      "home": "Everton",
+      "away": "Manchester City",
+      "hs": "0",
+      "as": "0",
+      "done": true
+    },
     {
       "date": "2026-12-29T19:30Z",
       "home": "Hull City",
@@ -154,14 +162,6 @@
       "hs": "0",
       "as": "4",
       "done": true
-    },
-    {
-      "date": "2026-12-26T15:00Z",
-      "home": "Ipswich Town",
-      "away": "Brentford",
-      "hs": "0",
-      "as": "0",
-      "done": true
     }
   ],
   "table": [
@@ -175,21 +175,21 @@
       "points": "38"
     },
     {
+      "team": "Manchester City",
+      "played": "18",
+      "wins": "10",
+      "draws": "5",
+      "losses": "3",
+      "gd": "+12",
+      "points": "35"
+    },
+    {
       "team": "Brighton & Hove Albion",
       "played": "18",
       "wins": "10",
       "draws": "4",
       "losses": "4",
       "gd": "+25",
-      "points": "34"
-    },
-    {
-      "team": "Manchester City",
-      "played": "17",
-      "wins": "10",
-      "draws": "4",
-      "losses": "3",
-      "gd": "+12",
       "points": "34"
     },
     {
@@ -274,21 +274,21 @@
       "points": "23"
     },
     {
+      "team": "Everton",
+      "played": "18",
+      "wins": "4",
+      "draws": "7",
+      "losses": "7",
+      "gd": "-7",
+      "points": "19"
+    },
+    {
       "team": "Nottingham Forest",
       "played": "17",
       "wins": "4",
       "draws": "6",
       "losses": "7",
       "gd": "-6",
-      "points": "18"
-    },
-    {
-      "team": "Everton",
-      "played": "17",
-      "wins": "4",
-      "draws": "6",
-      "losses": "7",
-      "gd": "-7",
       "points": "18"
     },
     {

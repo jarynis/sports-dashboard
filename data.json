@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-29T20:57:41.622513+00:00",
+  "updatedAt": "2026-12-29T21:54:52.693621+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-29T19:30Z",
-      "home": "Hull City",
-      "away": "Leeds United",
-      "hs": "0",
-      "as": "3",
-      "done": false
-    },
-    {
-      "date": "2026-12-29T19:30Z",
-      "home": "Tottenham Hotspur",
-      "away": "Brighton & Hove Albion",
-      "hs": "1",
-      "as": "1",
-      "done": false
-    },
     {
       "date": "2026-12-29T20:15Z",
       "home": "Everton",
@@ -80,9 +64,41 @@
       "hs": "0",
       "as": "0",
       "done": false
+    },
+    {
+      "date": "2027-01-01T20:00Z",
+      "home": "Leeds United",
+      "away": "Everton",
+      "hs": "0",
+      "as": "0",
+      "done": false
+    },
+    {
+      "date": "2027-01-02T12:30Z",
+      "home": "Brighton & Hove Albion",
+      "away": "Manchester United",
+      "hs": "0",
+      "as": "0",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-29T19:30Z",
+      "home": "Hull City",
+      "away": "Leeds United",
+      "hs": "0",
+      "as": "5",
+      "done": true
+    },
+    {
+      "date": "2026-12-29T19:30Z",
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion",
+      "hs": "1",
+      "as": "1",
+      "done": true
+    },
     {
       "date": "2026-12-27T19:00Z",
       "home": "Crystal Palace",
@@ -146,22 +162,6 @@
       "hs": "0",
       "as": "0",
       "done": true
-    },
-    {
-      "date": "2026-12-26T15:00Z",
-      "home": "Tottenham Hotspur",
-      "away": "AFC Bournemouth",
-      "hs": "1",
-      "as": "0",
-      "done": true
-    },
-    {
-      "date": "2026-12-26T12:30Z",
-      "home": "Aston Villa",
-      "away": "Leeds United",
-      "hs": "2",
-      "as": "0",
-      "done": true
     }
   ],
   "table": [
@@ -175,6 +175,15 @@
       "points": "38"
     },
     {
+      "team": "Brighton & Hove Albion",
+      "played": "18",
+      "wins": "10",
+      "draws": "4",
+      "losses": "4",
+      "gd": "+25",
+      "points": "34"
+    },
+    {
       "team": "Manchester City",
       "played": "17",
       "wins": "10",
@@ -184,13 +193,13 @@
       "points": "34"
     },
     {
-      "team": "Brighton & Hove Albion",
-      "played": "17",
-      "wins": "10",
-      "draws": "3",
+      "team": "Leeds United",
+      "played": "18",
+      "wins": "8",
+      "draws": "6",
       "losses": "4",
-      "gd": "+25",
-      "points": "33"
+      "gd": "+13",
+      "points": "30"
     },
     {
       "team": "Liverpool",
@@ -211,15 +220,6 @@
       "points": "28"
     },
     {
-      "team": "Leeds United",
-      "played": "17",
-      "wins": "7",
-      "draws": "6",
-      "losses": "4",
-      "gd": "+8",
-      "points": "27"
-    },
-    {
       "team": "Brentford",
       "played": "17",
       "wins": "6",
@@ -238,15 +238,6 @@
       "points": "26"
     },
     {
-      "team": "Hull City",
-      "played": "17",
-      "wins": "6",
-      "draws": "7",
-      "losses": "4",
-      "gd": "+6",
-      "points": "25"
-    },
-    {
       "team": "Newcastle United",
       "played": "17",
       "wins": "7",
@@ -256,13 +247,22 @@
       "points": "25"
     },
     {
-      "team": "Tottenham Hotspur",
-      "played": "17",
+      "team": "Hull City",
+      "played": "18",
       "wins": "6",
-      "draws": "5",
+      "draws": "7",
+      "losses": "5",
+      "gd": "+1",
+      "points": "25"
+    },
+    {
+      "team": "Tottenham Hotspur",
+      "played": "18",
+      "wins": "6",
+      "draws": "6",
       "losses": "6",
       "gd": "+1",
-      "points": "23"
+      "points": "24"
     },
     {
       "team": "AFC Bournemouth",

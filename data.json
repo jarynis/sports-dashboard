@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-29T20:03:10.648988+00:00",
+  "updatedAt": "2026-12-29T20:57:41.622513+00:00",
   "fixtures": [
     {
       "date": "2026-12-29T19:30Z",
       "home": "Hull City",
       "away": "Leeds United",
       "hs": "0",
-      "as": "1",
+      "as": "3",
       "done": false
     },
     {
@@ -14,7 +14,7 @@
       "home": "Tottenham Hotspur",
       "away": "Brighton & Hove Albion",
       "hs": "1",
-      "as": "0",
+      "as": "1",
       "done": false
     },
     {

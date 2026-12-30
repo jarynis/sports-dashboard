@@ -1,58 +1,58 @@
 {
-  "updatedAt": "2026-12-30T00:05:39.711442+00:00",
+  "updatedAt": "2026-12-30T01:40:59.411261+00:00",
   "fixtures": [
     {
       "date": "2026-12-30T00:00Z",
       "home": "Atlanta Hawks",
       "away": "Chicago Bulls",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "65",
+      "as": "62",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-30T00:00Z",
       "home": "Charlotte Hornets",
       "away": "Orlando Magic",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "66",
+      "as": "47",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-30T00:00Z",
       "home": "Indiana Pacers",
       "away": "LA Clippers",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "68",
+      "as": "84",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-30T01:00Z",
       "home": "Dallas Mavericks",
       "away": "Miami Heat",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "37",
+      "as": "15",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-30T01:00Z",
       "home": "Memphis Grizzlies",
       "away": "San Antonio Spurs",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "19",
+      "as": "29",
+      "state": "in",
       "done": false
     },
     {
       "date": "2026-12-30T01:00Z",
       "home": "Oklahoma City Thunder",
       "away": "Milwaukee Bucks",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "39",
+      "as": "30",
+      "state": "in",
       "done": false
     },
     {

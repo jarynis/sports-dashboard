@@ -1,52 +1,12 @@
 {
-  "updatedAt": "2026-12-30T20:56:53.864509+00:00",
+  "updatedAt": "2026-12-30T21:55:43.217087+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-30T19:30Z",
-      "home": "Coventry City",
-      "away": "Brentford",
-      "hs": "1",
-      "as": "2",
-      "done": false
-    },
-    {
-      "date": "2026-12-30T19:30Z",
-      "home": "Crystal Palace",
-      "away": "AFC Bournemouth",
-      "hs": "0",
-      "as": "0",
-      "done": false
-    },
-    {
-      "date": "2026-12-30T19:30Z",
-      "home": "Fulham",
-      "away": "Arsenal",
-      "hs": "1",
-      "as": "2",
-      "done": false
-    },
-    {
-      "date": "2026-12-30T19:30Z",
-      "home": "Manchester United",
-      "away": "Sunderland",
-      "hs": "2",
-      "as": "0",
-      "done": false
-    },
-    {
-      "date": "2026-12-30T19:30Z",
-      "home": "Newcastle United",
-      "away": "Nottingham Forest",
-      "hs": "2",
-      "as": "2",
-      "done": false
-    },
     {
       "date": "2026-12-30T20:15Z",
       "home": "Aston Villa",
       "away": "Liverpool",
       "hs": "2",
-      "as": "0",
+      "as": "3",
       "done": false
     },
     {
@@ -54,7 +14,7 @@
       "home": "Ipswich Town",
       "away": "Chelsea",
       "hs": "0",
-      "as": "1",
+      "as": "3",
       "done": false
     },
     {
@@ -80,9 +40,89 @@
       "hs": "0",
       "as": "0",
       "done": false
+    },
+    {
+      "date": "2027-01-02T15:00Z",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "hs": "0",
+      "as": "0",
+      "done": false
+    },
+    {
+      "date": "2027-01-02T15:00Z",
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "hs": "0",
+      "as": "0",
+      "done": false
+    },
+    {
+      "date": "2027-01-02T15:00Z",
+      "home": "Nottingham Forest",
+      "away": "Fulham",
+      "hs": "0",
+      "as": "0",
+      "done": false
+    },
+    {
+      "date": "2027-01-02T15:00Z",
+      "home": "Sunderland",
+      "away": "Hull City",
+      "hs": "0",
+      "as": "0",
+      "done": false
+    },
+    {
+      "date": "2027-01-02T17:30Z",
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa",
+      "hs": "0",
+      "as": "0",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-30T19:30Z",
+      "home": "Coventry City",
+      "away": "Brentford",
+      "hs": "1",
+      "as": "3",
+      "done": true
+    },
+    {
+      "date": "2026-12-30T19:30Z",
+      "home": "Crystal Palace",
+      "away": "AFC Bournemouth",
+      "hs": "0",
+      "as": "2",
+      "done": true
+    },
+    {
+      "date": "2026-12-30T19:30Z",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "hs": "1",
+      "as": "2",
+      "done": true
+    },
+    {
+      "date": "2026-12-30T19:30Z",
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "hs": "2",
+      "as": "0",
+      "done": true
+    },
+    {
+      "date": "2026-12-30T19:30Z",
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "hs": "2",
+      "as": "2",
+      "done": true
+    },
     {
       "date": "2026-12-29T20:15Z",
       "home": "Everton",
@@ -122,57 +162,17 @@
       "hs": "2",
       "as": "0",
       "done": true
-    },
-    {
-      "date": "2026-12-27T14:00Z",
-      "home": "Coventry City",
-      "away": "Chelsea",
-      "hs": "1",
-      "as": "3",
-      "done": true
-    },
-    {
-      "date": "2026-12-26T20:00Z",
-      "home": "Newcastle United",
-      "away": "Manchester City",
-      "hs": "1",
-      "as": "2",
-      "done": true
-    },
-    {
-      "date": "2026-12-26T17:30Z",
-      "home": "Hull City",
-      "away": "Liverpool",
-      "hs": "1",
-      "as": "1",
-      "done": true
-    },
-    {
-      "date": "2026-12-26T15:00Z",
-      "home": "Everton",
-      "away": "Sunderland",
-      "hs": "0",
-      "as": "2",
-      "done": true
-    },
-    {
-      "date": "2026-12-26T15:00Z",
-      "home": "Fulham",
-      "away": "Brighton & Hove Albion",
-      "hs": "0",
-      "as": "4",
-      "done": true
     }
   ],
   "table": [
     {
       "team": "Arsenal",
-      "played": "17",
-      "wins": "11",
+      "played": "18",
+      "wins": "12",
       "draws": "5",
       "losses": "1",
-      "gd": "+14",
-      "points": "38"
+      "gd": "+15",
+      "points": "41"
     },
     {
       "team": "Manchester City",
@@ -211,6 +211,15 @@
       "points": "30"
     },
     {
+      "team": "Brentford",
+      "played": "18",
+      "wins": "7",
+      "draws": "8",
+      "losses": "3",
+      "gd": "+14",
+      "points": "29"
+    },
+    {
       "team": "Aston Villa",
       "played": "17",
       "wins": "7",
@@ -218,15 +227,6 @@
       "losses": "3",
       "gd": "+8",
       "points": "28"
-    },
-    {
-      "team": "Brentford",
-      "played": "17",
-      "wins": "6",
-      "draws": "8",
-      "losses": "3",
-      "gd": "+12",
-      "points": "26"
     },
     {
       "team": "Chelsea",
@@ -239,12 +239,21 @@
     },
     {
       "team": "Newcastle United",
-      "played": "17",
+      "played": "18",
       "wins": "7",
-      "draws": "4",
+      "draws": "5",
       "losses": "6",
       "gd": "+3",
-      "points": "25"
+      "points": "26"
+    },
+    {
+      "team": "AFC Bournemouth",
+      "played": "18",
+      "wins": "7",
+      "draws": "5",
+      "losses": "6",
+      "gd": "+1",
+      "points": "26"
     },
     {
       "team": "Hull City",
@@ -265,13 +274,13 @@
       "points": "24"
     },
     {
-      "team": "AFC Bournemouth",
-      "played": "17",
-      "wins": "6",
-      "draws": "5",
-      "losses": "6",
-      "gd": "-1",
-      "points": "23"
+      "team": "Nottingham Forest",
+      "played": "18",
+      "wins": "4",
+      "draws": "7",
+      "losses": "7",
+      "gd": "-6",
+      "points": "19"
     },
     {
       "team": "Everton",
@@ -283,57 +292,39 @@
       "points": "19"
     },
     {
-      "team": "Nottingham Forest",
-      "played": "17",
+      "team": "Manchester United",
+      "played": "18",
       "wins": "4",
-      "draws": "6",
-      "losses": "7",
-      "gd": "-6",
-      "points": "18"
+      "draws": "5",
+      "losses": "9",
+      "gd": "-10",
+      "points": "17"
     },
     {
       "team": "Sunderland",
-      "played": "17",
+      "played": "18",
       "wins": "4",
       "draws": "5",
-      "losses": "8",
-      "gd": "-9",
+      "losses": "9",
+      "gd": "-11",
       "points": "17"
     },
     {
       "team": "Coventry City",
-      "played": "17",
+      "played": "18",
       "wins": "5",
       "draws": "1",
-      "losses": "11",
-      "gd": "-19",
+      "losses": "12",
+      "gd": "-21",
       "points": "16"
     },
     {
-      "team": "Manchester United",
-      "played": "17",
-      "wins": "3",
-      "draws": "5",
-      "losses": "9",
-      "gd": "-12",
-      "points": "14"
-    },
-    {
       "team": "Fulham",
-      "played": "17",
+      "played": "18",
       "wins": "2",
       "draws": "7",
-      "losses": "8",
-      "gd": "-12",
-      "points": "13"
-    },
-    {
-      "team": "Crystal Palace",
-      "played": "17",
-      "wins": "3",
-      "draws": "4",
-      "losses": "10",
-      "gd": "-16",
+      "losses": "9",
+      "gd": "-13",
       "points": "13"
     },
     {
@@ -343,6 +334,15 @@
       "draws": "4",
       "losses": "10",
       "gd": "-17",
+      "points": "13"
+    },
+    {
+      "team": "Crystal Palace",
+      "played": "18",
+      "wins": "3",
+      "draws": "4",
+      "losses": "11",
+      "gd": "-18",
       "points": "13"
     }
   ]

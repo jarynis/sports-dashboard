@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-30T05:28:34.872430+00:00",
+  "updatedAt": "2026-12-30T06:21:46.699369+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-30T03:30Z",
-      "home": "Los Angeles Lakers",
-      "away": "Houston Rockets",
-      "hs": "87",
-      "as": "76",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-31T00:00Z",
       "home": "Detroit Pistons",
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2026-12-31T23:00Z",
+      "home": "Sacramento Kings",
+      "away": "Brooklyn Nets",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-30T03:30Z",
+      "home": "Los Angeles Lakers",
+      "away": "Houston Rockets",
+      "hs": "131",
+      "as": "113",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-30T03:00Z",
       "home": "Portland Trail Blazers",
@@ -207,15 +216,6 @@
       "away": "Cleveland Cavaliers",
       "hs": "134",
       "as": "120",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-29T00:30Z",
-      "home": "Toronto Raptors",
-      "away": "New Orleans Pelicans",
-      "hs": "108",
-      "as": "95",
       "state": "post",
       "done": true
     }
@@ -316,9 +316,9 @@
       "played": "-",
       "wins": "22",
       "draws": "-",
-      "losses": "9",
-      "pct": ".710",
-      "streak": "L1"
+      "losses": "10",
+      "pct": ".688",
+      "streak": "L2"
     },
     {
       "team": "Indiana Pacers",
@@ -341,11 +341,11 @@
     {
       "team": "Los Angeles Lakers",
       "played": "-",
-      "wins": "24",
+      "wins": "25",
       "draws": "-",
       "losses": "8",
-      "pct": ".750",
-      "streak": "W1"
+      "pct": ".758",
+      "streak": "W2"
     },
     {
       "team": "Memphis Grizzlies",

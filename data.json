@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-30T19:09:33.702267+00:00",
+  "updatedAt": "2026-12-30T20:00:13.312463+00:00",
   "fixtures": [
     {
       "date": "2026-12-30T19:30Z",
       "home": "Coventry City",
       "away": "Brentford",
-      "hs": "0",
-      "as": "0",
+      "hs": "1",
+      "as": "1",
       "done": false
     },
     {
@@ -21,15 +21,15 @@
       "date": "2026-12-30T19:30Z",
       "home": "Fulham",
       "away": "Arsenal",
-      "hs": "0",
-      "as": "0",
+      "hs": "1",
+      "as": "1",
       "done": false
     },
     {
       "date": "2026-12-30T19:30Z",
       "home": "Manchester United",
       "away": "Sunderland",
-      "hs": "0",
+      "hs": "1",
       "as": "0",
       "done": false
     },
@@ -37,7 +37,7 @@
       "date": "2026-12-30T19:30Z",
       "home": "Newcastle United",
       "away": "Nottingham Forest",
-      "hs": "0",
+      "hs": "2",
       "as": "0",
       "done": false
     },

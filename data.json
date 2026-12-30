@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-30T21:55:43.217087+00:00",
+  "updatedAt": "2026-12-30T22:54:17.490869+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-30T20:15Z",
-      "home": "Aston Villa",
-      "away": "Liverpool",
-      "hs": "2",
-      "as": "3",
-      "done": false
-    },
-    {
-      "date": "2026-12-30T20:15Z",
-      "home": "Ipswich Town",
-      "away": "Chelsea",
-      "hs": "0",
-      "as": "3",
-      "done": false
-    },
     {
       "date": "2027-01-01T20:00Z",
       "home": "Leeds United",
@@ -80,9 +64,41 @@
       "hs": "0",
       "as": "0",
       "done": false
+    },
+    {
+      "date": "2027-01-03T14:00Z",
+      "home": "Chelsea",
+      "away": "Newcastle United",
+      "hs": "0",
+      "as": "0",
+      "done": false
+    },
+    {
+      "date": "2027-01-03T16:30Z",
+      "home": "Manchester City",
+      "away": "Tottenham Hotspur",
+      "hs": "0",
+      "as": "0",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-30T20:15Z",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "hs": "2",
+      "as": "5",
+      "done": true
+    },
+    {
+      "date": "2026-12-30T20:15Z",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "hs": "0",
+      "as": "4",
+      "done": true
+    },
     {
       "date": "2026-12-30T19:30Z",
       "home": "Coventry City",
@@ -146,22 +162,6 @@
       "hs": "1",
       "as": "1",
       "done": true
-    },
-    {
-      "date": "2026-12-27T19:00Z",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "hs": "1",
-      "as": "1",
-      "done": true
-    },
-    {
-      "date": "2026-12-27T16:30Z",
-      "home": "Manchester United",
-      "away": "Nottingham Forest",
-      "hs": "2",
-      "as": "0",
-      "done": true
     }
   ],
   "table": [
@@ -193,21 +193,21 @@
       "points": "34"
     },
     {
+      "team": "Liverpool",
+      "played": "18",
+      "wins": "9",
+      "draws": "6",
+      "losses": "3",
+      "gd": "+10",
+      "points": "33"
+    },
+    {
       "team": "Leeds United",
       "played": "18",
       "wins": "8",
       "draws": "6",
       "losses": "4",
       "gd": "+13",
-      "points": "30"
-    },
-    {
-      "team": "Liverpool",
-      "played": "17",
-      "wins": "8",
-      "draws": "6",
-      "losses": "3",
-      "gd": "+7",
       "points": "30"
     },
     {
@@ -220,22 +220,22 @@
       "points": "29"
     },
     {
-      "team": "Aston Villa",
-      "played": "17",
-      "wins": "7",
-      "draws": "7",
-      "losses": "3",
-      "gd": "+8",
-      "points": "28"
-    },
-    {
       "team": "Chelsea",
-      "played": "17",
-      "wins": "8",
+      "played": "18",
+      "wins": "9",
       "draws": "2",
       "losses": "7",
-      "gd": "+3",
-      "points": "26"
+      "gd": "+7",
+      "points": "29"
+    },
+    {
+      "team": "Aston Villa",
+      "played": "18",
+      "wins": "7",
+      "draws": "7",
+      "losses": "4",
+      "gd": "+5",
+      "points": "28"
     },
     {
       "team": "Newcastle United",
@@ -328,21 +328,21 @@
       "points": "13"
     },
     {
-      "team": "Ipswich Town",
-      "played": "17",
-      "wins": "3",
-      "draws": "4",
-      "losses": "10",
-      "gd": "-17",
-      "points": "13"
-    },
-    {
       "team": "Crystal Palace",
       "played": "18",
       "wins": "3",
       "draws": "4",
       "losses": "11",
       "gd": "-18",
+      "points": "13"
+    },
+    {
+      "team": "Ipswich Town",
+      "played": "18",
+      "wins": "3",
+      "draws": "4",
+      "losses": "11",
+      "gd": "-21",
       "points": "13"
     }
   ]

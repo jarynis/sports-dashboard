@@ -1,30 +1,12 @@
 {
-  "updatedAt": "2026-12-31T04:29:21.204826+00:00",
+  "updatedAt": "2026-12-31T05:28:37.424152+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-31T02:00Z",
-      "home": "Phoenix Suns",
-      "away": "Philadelphia 76ers",
-      "hs": "113",
-      "as": "115",
-      "state": "in",
-      "done": false
-    },
-    {
-      "date": "2026-12-31T02:00Z",
-      "home": "Utah Jazz",
-      "away": "New York Knicks",
-      "hs": "94",
-      "as": "96",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-31T03:00Z",
       "home": "Golden State Warriors",
       "away": "Houston Rockets",
-      "hs": "65",
-      "as": "66",
+      "hs": "106",
+      "as": "105",
       "state": "in",
       "done": false
     },
@@ -108,9 +90,45 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2027-01-01T22:00Z",
+      "home": "Washington Wizards",
+      "away": "San Antonio Spurs",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
+    },
+    {
+      "date": "2027-01-02T00:30Z",
+      "home": "Detroit Pistons",
+      "away": "Orlando Magic",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-31T02:00Z",
+      "home": "Phoenix Suns",
+      "away": "Philadelphia 76ers",
+      "hs": "123",
+      "as": "117",
+      "state": "post",
+      "done": true
+    },
+    {
+      "date": "2026-12-31T02:00Z",
+      "home": "Utah Jazz",
+      "away": "New York Knicks",
+      "hs": "111",
+      "as": "115",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-31T01:00Z",
       "home": "Chicago Bulls",
@@ -198,24 +216,6 @@
       "away": "Chicago Bulls",
       "hs": "112",
       "as": "111",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-30T00:00Z",
-      "home": "Charlotte Hornets",
-      "away": "Orlando Magic",
-      "hs": "102",
-      "as": "79",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-30T00:00Z",
-      "home": "Indiana Pacers",
-      "away": "LA Clippers",
-      "hs": "120",
-      "as": "118",
       "state": "post",
       "done": true
     }
@@ -395,11 +395,11 @@
     {
       "team": "New York Knicks",
       "played": "-",
-      "wins": "16",
+      "wins": "17",
       "draws": "-",
       "losses": "16",
-      "pct": ".500",
-      "streak": "W1"
+      "pct": ".515",
+      "streak": "W2"
     },
     {
       "team": "Oklahoma City Thunder",
@@ -424,18 +424,18 @@
       "played": "-",
       "wins": "22",
       "draws": "-",
-      "losses": "11",
-      "pct": ".667",
-      "streak": "W3"
+      "losses": "12",
+      "pct": ".647",
+      "streak": "L1"
     },
     {
       "team": "Phoenix Suns",
       "played": "-",
-      "wins": "16",
+      "wins": "17",
       "draws": "-",
       "losses": "16",
-      "pct": ".500",
-      "streak": "W1"
+      "pct": ".515",
+      "streak": "W2"
     },
     {
       "team": "Portland Trail Blazers",
@@ -478,9 +478,9 @@
       "played": "-",
       "wins": "9",
       "draws": "-",
-      "losses": "24",
-      "pct": ".273",
-      "streak": "W1"
+      "losses": "25",
+      "pct": ".265",
+      "streak": "L1"
     },
     {
       "team": "Washington Wizards",

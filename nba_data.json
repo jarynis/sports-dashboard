@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-31T03:24:50.098606+00:00",
+  "updatedAt": "2026-12-31T04:29:21.204826+00:00",
   "fixtures": [
     {
       "date": "2026-12-31T02:00Z",
       "home": "Phoenix Suns",
       "away": "Philadelphia 76ers",
-      "hs": "58",
-      "as": "62",
+      "hs": "113",
+      "as": "115",
       "state": "in",
       "done": false
     },
@@ -14,8 +14,8 @@
       "date": "2026-12-31T02:00Z",
       "home": "Utah Jazz",
       "away": "New York Knicks",
-      "hs": "57",
-      "as": "67",
+      "hs": "94",
+      "as": "96",
       "state": "in",
       "done": false
     },
@@ -23,8 +23,8 @@
       "date": "2026-12-31T03:00Z",
       "home": "Golden State Warriors",
       "away": "Houston Rockets",
-      "hs": "18",
-      "as": "16",
+      "hs": "65",
+      "as": "66",
       "state": "in",
       "done": false
     },

@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-31T17:19:54.578513+00:00",
+  "updatedAt": "2026-12-31T18:12:42.528790+00:00",
   "fixtures": [
     {
       "date": "2026-12-31T18:00Z",
       "home": "Charlotte Hornets",
       "away": "San Antonio Spurs",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "4",
+      "as": "2",
+      "state": "in",
       "done": false
     },
     {

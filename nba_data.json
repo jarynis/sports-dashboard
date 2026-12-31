@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-31T21:12:58.413005+00:00",
+  "updatedAt": "2026-12-31T22:10:37.227416+00:00",
   "fixtures": [
     {
       "date": "2026-12-31T20:00Z",
       "home": "Atlanta Hawks",
       "away": "Milwaukee Bucks",
-      "hs": "56",
-      "as": "46",
+      "hs": "117",
+      "as": "103",
       "state": "in",
       "done": false
     },
@@ -14,8 +14,8 @@
       "date": "2026-12-31T20:00Z",
       "home": "Cleveland Cavaliers",
       "away": "LA Clippers",
-      "hs": "65",
-      "as": "63",
+      "hs": "121",
+      "as": "103",
       "state": "in",
       "done": false
     },
@@ -23,8 +23,8 @@
       "date": "2026-12-31T20:00Z",
       "home": "Indiana Pacers",
       "away": "Orlando Magic",
-      "hs": "46",
-      "as": "61",
+      "hs": "87",
+      "as": "118",
       "state": "in",
       "done": false
     },
@@ -32,8 +32,8 @@
       "date": "2026-12-31T21:00Z",
       "home": "Minnesota Timberwolves",
       "away": "Denver Nuggets",
-      "hs": "8",
-      "as": "8",
+      "hs": "53",
+      "as": "52",
       "state": "in",
       "done": false
     },

@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2027-01-01T21:49:42.369937+00:00",
+  "updatedAt": "2027-01-01T22:50:31.279195+00:00",
   "fixtures": [
-    {
-      "date": "2027-01-01T20:00Z",
-      "home": "Leeds United",
-      "away": "Everton",
-      "hs": "3",
-      "as": "1",
-      "done": false
-    },
     {
       "date": "2027-01-02T12:30Z",
       "home": "Brighton & Hove Albion",
@@ -80,9 +72,25 @@
       "hs": "0",
       "as": "0",
       "done": false
+    },
+    {
+      "date": "2027-01-05T19:30Z",
+      "home": "Arsenal",
+      "away": "Brentford",
+      "hs": "0",
+      "as": "0",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2027-01-01T20:00Z",
+      "home": "Leeds United",
+      "away": "Everton",
+      "hs": "3",
+      "as": "1",
+      "done": true
+    },
     {
       "date": "2026-12-30T20:15Z",
       "home": "Aston Villa",
@@ -154,14 +162,6 @@
       "hs": "0",
       "as": "5",
       "done": true
-    },
-    {
-      "date": "2026-12-29T19:30Z",
-      "home": "Tottenham Hotspur",
-      "away": "Brighton & Hove Albion",
-      "hs": "1",
-      "as": "1",
-      "done": true
     }
   ],
   "table": [
@@ -193,6 +193,15 @@
       "points": "34"
     },
     {
+      "team": "Leeds United",
+      "played": "19",
+      "wins": "9",
+      "draws": "6",
+      "losses": "4",
+      "gd": "+15",
+      "points": "33"
+    },
+    {
       "team": "Liverpool",
       "played": "18",
       "wins": "9",
@@ -200,15 +209,6 @@
       "losses": "3",
       "gd": "+10",
       "points": "33"
-    },
-    {
-      "team": "Leeds United",
-      "played": "18",
-      "wins": "8",
-      "draws": "6",
-      "losses": "4",
-      "gd": "+13",
-      "points": "30"
     },
     {
       "team": "Brentford",
@@ -284,11 +284,11 @@
     },
     {
       "team": "Everton",
-      "played": "18",
+      "played": "19",
       "wins": "4",
       "draws": "7",
-      "losses": "7",
-      "gd": "-7",
+      "losses": "8",
+      "gd": "-9",
       "points": "19"
     },
     {

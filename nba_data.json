@@ -1,22 +1,13 @@
 {
-  "updatedAt": "2026-12-31T23:09:22.572361+00:00",
+  "updatedAt": "2027-01-01T00:04:10.743289+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-31T21:00Z",
-      "home": "Minnesota Timberwolves",
-      "away": "Denver Nuggets",
-      "hs": "96",
-      "as": "105",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2026-12-31T23:00Z",
       "home": "Sacramento Kings",
       "away": "Brooklyn Nets",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "49",
+      "as": "66",
+      "state": "in",
       "done": false
     },
     {
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2027-01-02T22:00Z",
+      "home": "Denver Nuggets",
+      "away": "New York Knicks",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-31T21:00Z",
+      "home": "Minnesota Timberwolves",
+      "away": "Denver Nuggets",
+      "hs": "114",
+      "as": "123",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-31T20:00Z",
       "home": "Atlanta Hawks",
@@ -209,15 +218,6 @@
       "as": "113",
       "state": "post",
       "done": true
-    },
-    {
-      "date": "2026-12-30T03:00Z",
-      "home": "Portland Trail Blazers",
-      "away": "Brooklyn Nets",
-      "hs": "132",
-      "as": "118",
-      "state": "post",
-      "done": true
     }
   ],
   "table": [
@@ -287,11 +287,11 @@
     {
       "team": "Denver Nuggets",
       "played": "-",
-      "wins": "18",
+      "wins": "19",
       "draws": "-",
       "losses": "13",
-      "pct": ".581",
-      "streak": "L1"
+      "pct": ".594",
+      "streak": "W1"
     },
     {
       "team": "Detroit Pistons",
@@ -379,9 +379,9 @@
       "played": "-",
       "wins": "22",
       "draws": "-",
-      "losses": "12",
-      "pct": ".647",
-      "streak": "W1"
+      "losses": "13",
+      "pct": ".629",
+      "streak": "L1"
     },
     {
       "team": "New Orleans Pelicans",

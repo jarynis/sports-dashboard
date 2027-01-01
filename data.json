@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-01T20:54:47.654957+00:00",
+  "updatedAt": "2027-01-01T21:49:42.369937+00:00",
   "fixtures": [
     {
       "date": "2027-01-01T20:00Z",
       "home": "Leeds United",
       "away": "Everton",
       "hs": "3",
-      "as": "0",
+      "as": "1",
       "done": false
     },
     {

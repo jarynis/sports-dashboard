@@ -1,31 +1,22 @@
 {
-  "updatedAt": "2027-01-01T00:04:10.743289+00:00",
+  "updatedAt": "2027-01-01T01:46:11.293218+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-31T23:00Z",
-      "home": "Sacramento Kings",
-      "away": "Brooklyn Nets",
-      "hs": "49",
-      "as": "66",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2027-01-01T01:00Z",
       "home": "New Orleans Pelicans",
       "away": "Los Angeles Lakers",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "38",
+      "as": "47",
+      "state": "in",
       "done": false
     },
     {
       "date": "2027-01-01T01:00Z",
       "home": "Oklahoma City Thunder",
       "away": "Miami Heat",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "30",
+      "as": "36",
+      "state": "in",
       "done": false
     },
     {
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2027-01-03T00:00Z",
+      "home": "Indiana Pacers",
+      "away": "Minnesota Timberwolves",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2026-12-31T23:00Z",
+      "home": "Sacramento Kings",
+      "away": "Brooklyn Nets",
+      "hs": "105",
+      "as": "129",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2026-12-31T21:00Z",
       "home": "Minnesota Timberwolves",
@@ -209,15 +218,6 @@
       "as": "97",
       "state": "post",
       "done": true
-    },
-    {
-      "date": "2026-12-30T03:30Z",
-      "home": "Los Angeles Lakers",
-      "away": "Houston Rockets",
-      "hs": "131",
-      "as": "113",
-      "state": "post",
-      "done": true
     }
   ],
   "table": [
@@ -242,11 +242,11 @@
     {
       "team": "Brooklyn Nets",
       "played": "-",
-      "wins": "12",
+      "wins": "13",
       "draws": "-",
       "losses": "21",
-      "pct": ".364",
-      "streak": "L2"
+      "pct": ".382",
+      "streak": "W1"
     },
     {
       "team": "Charlotte Hornets",
@@ -451,9 +451,9 @@
       "played": "-",
       "wins": "4",
       "draws": "-",
-      "losses": "27",
-      "pct": ".129",
-      "streak": "L5"
+      "losses": "28",
+      "pct": ".125",
+      "streak": "L6"
     },
     {
       "team": "San Antonio Spurs",

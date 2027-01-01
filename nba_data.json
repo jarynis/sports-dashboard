@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2027-01-01T04:31:27.339894+00:00",
+  "updatedAt": "2027-01-01T05:29:43.232429+00:00",
   "fixtures": [
-    {
-      "date": "2027-01-01T02:00Z",
-      "home": "Phoenix Suns",
-      "away": "New York Knicks",
-      "hs": "115",
-      "as": "96",
-      "state": "in",
-      "done": false
-    },
     {
       "date": "2027-01-01T22:00Z",
       "home": "Washington Wizards",
@@ -108,9 +99,27 @@
       "as": "0",
       "state": "pre",
       "done": false
+    },
+    {
+      "date": "2027-01-03T01:00Z",
+      "home": "Chicago Bulls",
+      "away": "Los Angeles Lakers",
+      "hs": "0",
+      "as": "0",
+      "state": "pre",
+      "done": false
     }
   ],
   "results": [
+    {
+      "date": "2027-01-01T02:00Z",
+      "home": "Phoenix Suns",
+      "away": "New York Knicks",
+      "hs": "121",
+      "as": "102",
+      "state": "post",
+      "done": true
+    },
     {
       "date": "2027-01-01T01:00Z",
       "home": "New Orleans Pelicans",
@@ -206,15 +215,6 @@
       "home": "Utah Jazz",
       "away": "New York Knicks",
       "hs": "111",
-      "as": "115",
-      "state": "post",
-      "done": true
-    },
-    {
-      "date": "2026-12-31T01:00Z",
-      "home": "Chicago Bulls",
-      "away": "Boston Celtics",
-      "hs": "100",
       "as": "115",
       "state": "post",
       "done": true
@@ -397,9 +397,9 @@
       "played": "-",
       "wins": "17",
       "draws": "-",
-      "losses": "16",
-      "pct": ".515",
-      "streak": "W2"
+      "losses": "17",
+      "pct": ".500",
+      "streak": "L1"
     },
     {
       "team": "Oklahoma City Thunder",
@@ -431,11 +431,11 @@
     {
       "team": "Phoenix Suns",
       "played": "-",
-      "wins": "17",
+      "wins": "18",
       "draws": "-",
       "losses": "16",
-      "pct": ".515",
-      "streak": "W2"
+      "pct": ".529",
+      "streak": "W3"
     },
     {
       "team": "Portland Trail Blazers",

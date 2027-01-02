@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-02T01:35:57.482907+00:00",
+  "updatedAt": "2027-01-02T02:22:45.655369+00:00",
   "fixtures": [
     {
       "date": "2027-01-02T00:30Z",
       "home": "Detroit Pistons",
       "away": "Orlando Magic",
-      "hs": "60",
-      "as": "45",
+      "hs": "92",
+      "as": "80",
       "state": "in",
       "done": false
     },
@@ -14,8 +14,8 @@
       "date": "2027-01-02T00:30Z",
       "home": "Toronto Raptors",
       "away": "LA Clippers",
-      "hs": "54",
-      "as": "47",
+      "hs": "86",
+      "as": "72",
       "state": "in",
       "done": false
     },
@@ -23,8 +23,8 @@
       "date": "2027-01-02T01:00Z",
       "home": "Milwaukee Bucks",
       "away": "Philadelphia 76ers",
-      "hs": "17",
-      "as": "22",
+      "hs": "51",
+      "as": "53",
       "state": "in",
       "done": false
     },
@@ -32,9 +32,9 @@
       "date": "2027-01-02T01:30Z",
       "home": "Houston Rockets",
       "away": "Dallas Mavericks",
-      "hs": "0",
-      "as": "0",
-      "state": "pre",
+      "hs": "32",
+      "as": "40",
+      "state": "in",
       "done": false
     },
     {

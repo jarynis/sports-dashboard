@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-01T23:06:19.324068+00:00",
+  "updatedAt": "2027-01-02T00:03:37.345137+00:00",
   "fixtures": [
     {
       "date": "2027-01-01T22:00Z",
       "home": "Washington Wizards",
       "away": "San Antonio Spurs",
-      "hs": "53",
-      "as": "62",
+      "hs": "77",
+      "as": "111",
       "state": "in",
       "done": false
     },
